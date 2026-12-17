@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T23:25:47Z",
- "tracking_now": 51,
+ "updated": "2026-12-17T23:40:05Z",
+ "tracking_now": 50,
  "total": {
   "n": 5000,
   "hit50": 34.4,
@@ -27,8 +27,8 @@
   },
   {
    "label": "60-69",
-   "n": 667,
-   "hit50": 36.9,
+   "n": 668,
+   "hit50": 36.8,
    "hit100": 24.9,
    "crash": 82.6,
    "median_24h": -95.9
@@ -43,7 +43,7 @@
   },
   {
    "label": "under 50",
-   "n": 2536,
+   "n": 2535,
    "hit50": 35.2,
    "hit100": 22.1,
    "crash": 63.1,
@@ -51,24 +51,6 @@
   }
  ],
  "signals": [
-  {
-   "signal": "on_bonding_curve",
-   "high": {
-    "n": 1666,
-    "hit50": 30,
-    "hit100": 18.7,
-    "crash": 74.1,
-    "median_24h": -85.8
-   },
-   "low": {
-    "n": 1666,
-    "hit50": 35.8,
-    "hit100": 23.7,
-    "crash": 74.2,
-    "median_24h": -93.8
-   },
-   "lift": -5.8
-  },
   {
    "signal": "age_hours",
    "high": {
@@ -82,17 +64,35 @@
     "n": 1666,
     "hit50": 31.2,
     "hit100": 21.5,
-    "crash": 84.7,
+    "crash": 84.8,
     "median_24h": -91.2
    },
    "lift": 5.8
   },
   {
+   "signal": "on_bonding_curve",
+   "high": {
+    "n": 1666,
+    "hit50": 30,
+    "hit100": 18.7,
+    "crash": 74.1,
+    "median_24h": -85.8
+   },
+   "low": {
+    "n": 1666,
+    "hit50": 35.7,
+    "hit100": 23.6,
+    "crash": 74.2,
+    "median_24h": -93.8
+   },
+   "lift": -5.7
+  },
+  {
    "signal": "market_cap",
    "high": {
     "n": 1666,
-    "hit50": 36.4,
-    "hit100": 21.4,
+    "hit50": 36.3,
+    "hit100": 21.3,
     "crash": 71.7,
     "median_24h": -98.3
    },
@@ -103,7 +103,7 @@
     "crash": 72.9,
     "median_24h": -85.3
    },
-   "lift": 5.8
+   "lift": 5.7
   },
   {
    "signal": "volume_accel",
@@ -117,8 +117,8 @@
    "low": {
     "n": 1666,
     "hit50": 37.1,
-    "hit100": 22.4,
-    "crash": 61.1,
+    "hit100": 22.3,
+    "crash": 61,
     "median_24h": -84.7
    },
    "lift": -5.6
@@ -134,20 +134,20 @@
    },
    "low": {
     "n": 1666,
-    "hit50": 32.5,
+    "hit50": 32.4,
     "hit100": 19.9,
     "crash": 66.7,
     "median_24h": -87.4
    },
-   "lift": 4.7
+   "lift": 4.8
   },
   {
    "signal": "insider_group_pct",
    "high": {
     "n": 1666,
     "hit50": 31.6,
-    "hit100": 19.5,
-    "crash": 64.4,
+    "hit100": 19.4,
+    "crash": 64.3,
     "median_24h": -84.5
    },
    "low": {
@@ -171,29 +171,11 @@
    "low": {
     "n": 1231,
     "hit50": 37.4,
-    "hit100": 22.4,
-    "crash": 71.8,
+    "hit100": 22.3,
+    "crash": 71.9,
     "median_24h": -98.8
    },
    "lift": -3
-  },
-  {
-   "signal": "hot_theme",
-   "high": {
-    "n": 1666,
-    "hit50": 35.6,
-    "hit100": 23.3,
-    "crash": 76.2,
-    "median_24h": -91.6
-   },
-   "low": {
-    "n": 1666,
-    "hit50": 32.7,
-    "hit100": 21,
-    "crash": 72.6,
-    "median_24h": -87.7
-   },
-   "lift": 2.9
   },
   {
    "signal": "holders",
@@ -214,10 +196,28 @@
    "lift": 2.8
   },
   {
+   "signal": "hot_theme",
+   "high": {
+    "n": 1666,
+    "hit50": 35.5,
+    "hit100": 23.2,
+    "crash": 76.2,
+    "median_24h": -91.6
+   },
+   "low": {
+    "n": 1666,
+    "hit50": 32.7,
+    "hit100": 21,
+    "crash": 72.6,
+    "median_24h": -87.7
+   },
+   "lift": 2.8
+  },
+  {
    "signal": "growth_since_seen",
    "high": {
     "n": 1666,
-    "hit50": 34.9,
+    "hit50": 34.8,
     "hit100": 21.8,
     "crash": 64.6,
     "median_24h": -86.3
@@ -226,16 +226,16 @@
     "n": 1666,
     "hit50": 32.4,
     "hit100": 20,
-    "crash": 73.5,
-    "median_24h": -89.8
+    "crash": 73.4,
+    "median_24h": -89.7
    },
-   "lift": 2.5
+   "lift": 2.4
   },
   {
    "signal": "paid_boosts",
    "high": {
     "n": 1666,
-    "hit50": 35.2,
+    "hit50": 35.1,
     "hit100": 21.7,
     "crash": 69.6,
     "median_24h": -89.1
@@ -243,19 +243,19 @@
    "low": {
     "n": 1666,
     "hit50": 32.7,
-    "hit100": 21.2,
+    "hit100": 21.1,
     "crash": 75,
     "median_24h": -89
    },
-   "lift": 2.5
+   "lift": 2.4
   },
   {
    "signal": "buy_pressure_1h",
    "high": {
     "n": 1666,
     "hit50": 35.7,
-    "hit100": 22.5,
-    "crash": 83.2,
+    "hit100": 22.4,
+    "crash": 83.1,
     "median_24h": -97.8
    },
    "low": {
@@ -289,14 +289,14 @@
    "signal": "top10_pct",
    "high": {
     "n": 1666,
-    "hit50": 34.1,
-    "hit100": 21.4,
+    "hit50": 34,
+    "hit100": 21.3,
     "crash": 65.5,
     "median_24h": -85.4
    },
    "low": {
     "n": 1666,
-    "hit50": 34.3,
+    "hit50": 34.2,
     "hit100": 21.4,
     "crash": 81.1,
     "median_24h": -96.6
