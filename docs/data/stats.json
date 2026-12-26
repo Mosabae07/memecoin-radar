@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:52:44Z",
+ "updated": "2026-12-26T20:07:02Z",
  "tracking_now": 66,
  "total": {
   "n": 5000,
@@ -19,15 +19,15 @@
   },
   {
    "label": "70-79",
-   "n": 310,
-   "hit50": 35.5,
-   "hit100": 22.9,
+   "n": 311,
+   "hit50": 35.4,
+   "hit100": 22.8,
    "crash": 84.2,
-   "median_24h": -98.1
+   "median_24h": -98.2
   },
   {
    "label": "60-69",
-   "n": 661,
+   "n": 660,
    "hit50": 38,
    "hit100": 25.3,
    "crash": 82.3,
@@ -52,6 +52,24 @@
  ],
  "signals": [
   {
+   "signal": "on_bonding_curve",
+   "high": {
+    "n": 1666,
+    "hit50": 31,
+    "hit100": 20.1,
+    "crash": 73.3,
+    "median_24h": -86.3
+   },
+   "low": {
+    "n": 1666,
+    "hit50": 35.8,
+    "hit100": 24.1,
+    "crash": 72.3,
+    "median_24h": -92.5
+   },
+   "lift": -4.8
+  },
+  {
    "signal": "age_hours",
    "high": {
     "n": 1666,
@@ -64,28 +82,10 @@
     "n": 1666,
     "hit50": 31.9,
     "hit100": 22.4,
-    "crash": 83.7,
+    "crash": 83.6,
     "median_24h": -91.3
    },
    "lift": 4.8
-  },
-  {
-   "signal": "on_bonding_curve",
-   "high": {
-    "n": 1666,
-    "hit50": 31,
-    "hit100": 20.1,
-    "crash": 73.3,
-    "median_24h": -86.3
-   },
-   "low": {
-    "n": 1666,
-    "hit50": 35.7,
-    "hit100": 24,
-    "crash": 72.3,
-    "median_24h": -92.5
-   },
-   "lift": -4.7
   },
   {
    "signal": "market_cap",
@@ -238,13 +238,13 @@
     "hit50": 34.8,
     "hit100": 22.6,
     "crash": 63,
-    "median_24h": -86
+    "median_24h": -86.1
    },
    "low": {
     "n": 1666,
     "hit50": 33.4,
     "hit100": 21.2,
-    "crash": 71.7,
+    "crash": 71.6,
     "median_24h": -89.1
    },
    "lift": 1.4
@@ -289,8 +289,8 @@
    "signal": "paid_boosts",
    "high": {
     "n": 1666,
-    "hit50": 34.6,
-    "hit100": 22.1,
+    "hit50": 34.5,
+    "hit100": 22,
     "crash": 67,
     "median_24h": -88.9
    },
@@ -299,9 +299,9 @@
     "hit50": 34.1,
     "hit100": 23,
     "crash": 74.1,
-    "median_24h": -88.8
+    "median_24h": -88.7
    },
-   "lift": 0.5
+   "lift": 0.4
   }
  ]
 }
