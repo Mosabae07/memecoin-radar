@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:18:59Z",
- "tracking_now": 55,
+ "updated": "2027-01-01T07:33:19Z",
+ "tracking_now": 54,
  "total": {
   "n": 5000,
   "hit50": 34.8,
   "hit100": 22.4,
-  "crash": 70.6,
+  "crash": 70.5,
   "median_24h": -89.2
  },
  "bands": [
@@ -44,9 +44,9 @@
   {
    "label": "under 50",
    "n": 2623,
-   "hit50": 34.7,
+   "hit50": 34.8,
    "hit100": 22.1,
-   "crash": 61.6,
+   "crash": 61.5,
    "median_24h": -84.8
   }
  ],
@@ -73,7 +73,7 @@
    "signal": "on_bonding_curve",
    "high": {
     "n": 1666,
-    "hit50": 31.3,
+    "hit50": 31.4,
     "hit100": 20.2,
     "crash": 71.8,
     "median_24h": -86.8
@@ -85,7 +85,7 @@
     "crash": 71.8,
     "median_24h": -92.3
    },
-   "lift": -4.7
+   "lift": -4.6
   },
   {
    "signal": "buy_pressure_5m",
@@ -109,9 +109,9 @@
    "signal": "age_hours",
    "high": {
     "n": 1666,
-    "hit50": 36.6,
+    "hit50": 36.7,
     "hit100": 21.5,
-    "crash": 48.2,
+    "crash": 48.1,
     "median_24h": -71.9
    },
    "low": {
@@ -121,7 +121,7 @@
     "crash": 83.1,
     "median_24h": -91.5
    },
-   "lift": 4.1
+   "lift": 4.2
   },
   {
    "signal": "insider_group_pct",
@@ -135,8 +135,8 @@
    "low": {
     "n": 1666,
     "hit50": 35.7,
-    "hit100": 23,
-    "crash": 76.5,
+    "hit100": 23.1,
+    "crash": 76.4,
     "median_24h": -91.1
    },
    "lift": -3.9
@@ -183,17 +183,35 @@
     "n": 1666,
     "hit50": 35.8,
     "hit100": 22.4,
-    "crash": 67.4,
+    "crash": 67.3,
     "median_24h": -94.4
    },
    "low": {
     "n": 1666,
-    "hit50": 33.5,
-    "hit100": 21.3,
+    "hit50": 33.6,
+    "hit100": 21.4,
     "crash": 69.7,
     "median_24h": -86.5
    },
-   "lift": 2.3
+   "lift": 2.2
+  },
+  {
+   "signal": "liquidity_ratio",
+   "high": {
+    "n": 1259,
+    "hit50": 35.4,
+    "hit100": 24.7,
+    "crash": 67.9,
+    "median_24h": -87.5
+   },
+   "low": {
+    "n": 1259,
+    "hit50": 37.5,
+    "hit100": 22.6,
+    "crash": 69.9,
+    "median_24h": -98.8
+   },
+   "lift": -2.1
   },
   {
    "signal": "change_1h",
@@ -210,24 +228,6 @@
     "hit100": 22.7,
     "crash": 58,
     "median_24h": -82.9
-   },
-   "lift": -2
-  },
-  {
-   "signal": "liquidity_ratio",
-   "high": {
-    "n": 1258,
-    "hit50": 35.5,
-    "hit100": 24.7,
-    "crash": 67.9,
-    "median_24h": -87.5
-   },
-   "low": {
-    "n": 1258,
-    "hit50": 37.5,
-    "hit100": 22.6,
-    "crash": 69.9,
-    "median_24h": -98.8
    },
    "lift": -2
   },
@@ -253,9 +253,9 @@
    "signal": "hot_theme",
    "high": {
     "n": 1666,
-    "hit50": 35.7,
+    "hit50": 35.8,
     "hit100": 23.8,
-    "crash": 74.2,
+    "crash": 74.1,
     "median_24h": -91.2
    },
    "low": {
@@ -265,32 +265,14 @@
     "crash": 69.8,
     "median_24h": -88
    },
-   "lift": 0.8
-  },
-  {
-   "signal": "top10_pct",
-   "high": {
-    "n": 1666,
-    "hit50": 34.5,
-    "hit100": 21.9,
-    "crash": 63.1,
-    "median_24h": -85.1
-   },
-   "low": {
-    "n": 1666,
-    "hit50": 34.6,
-    "hit100": 21.4,
-    "crash": 78.8,
-    "median_24h": -95.2
-   },
-   "lift": -0.1
+   "lift": 0.9
   },
   {
    "signal": "paid_boosts",
    "high": {
     "n": 1666,
     "hit50": 34.2,
-    "hit100": 22.1,
+    "hit100": 22,
     "crash": 66.4,
     "median_24h": -88.9
    },
@@ -302,6 +284,24 @@
     "median_24h": -89.3
    },
    "lift": -0.1
+  },
+  {
+   "signal": "top10_pct",
+   "high": {
+    "n": 1666,
+    "hit50": 34.6,
+    "hit100": 22,
+    "crash": 63,
+    "median_24h": -85.1
+   },
+   "low": {
+    "n": 1666,
+    "hit50": 34.6,
+    "hit100": 21.4,
+    "crash": 78.8,
+    "median_24h": -95.2
+   },
+   "lift": 0
   }
  ]
 }
