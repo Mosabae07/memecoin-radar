@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T03:14:32Z",
- "updated_ms": 1798773272833,
+ "updated": "2027-01-01T03:28:52Z",
+ "updated_ms": 1798774132491,
  "took_s": 17.6,
  "counts": {
-  "scanned": 196,
+  "scanned": 199,
   "watch": 0,
-  "wait": 10,
+  "wait": 13,
   "skip": 186,
   "rugchecks": 12
  },
@@ -63,29 +63,29 @@
    "url": "https://dexscreener.com/solana/gjzxjph5hxp34tenbj8nrly2zsajtr9ivspsruucefvj",
    "dex": "pumpswap",
    "quote": "NVDAx",
-   "price": 0.00007014,
-   "mcap": 70141,
-   "liq": 21352,
-   "age_h": 1.9,
-   "chg_m5": 20.93,
-   "chg_h1": 47.51,
-   "chg_h24": 46.27,
-   "vol_h1": 4027,
-   "buys_h1": 36,
-   "sells_h1": 28,
-   "buys_m5": 6,
-   "sells_m5": 3,
+   "price": 0.0000636,
+   "mcap": 63609,
+   "liq": 20252,
+   "age_h": 2.2,
+   "chg_m5": 1.93,
+   "chg_h1": 38.88,
+   "chg_h24": 32.65,
+   "vol_h1": 5454,
+   "buys_h1": 43,
+   "sells_h1": 38,
+   "buys_m5": 2,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
-   "score": 69,
+   "score": 49,
    "verdict": "WAIT",
    "reasons": [
-    "67% of trades in the last 5 min are buys",
-    "volume is speeding up (4.6x the hourly pace)",
-    "market cap up +1161% since the radar first saw it"
+    "100% of trades in the last 5 min are buys",
+    "market cap up +1044% since the radar first saw it"
    ],
    "concerns": [
-    "safety check pending (next scan): cannot be a pick until checked"
+    "safety check pending (next scan): cannot be a pick until checked",
+    "volume is fading"
    ],
    "red_flags": [],
    "links": [
@@ -110,20 +110,20 @@
     "runs": 10000,
     "similar": 60,
     "plan": {
-     "tp": 2,
+     "tp": 1,
      "sl": -0.2
     },
-    "p_tp": 24,
-    "p_sl": 76,
+    "p_tp": 24.4,
+    "p_sl": 75.7,
     "p_both": 0,
     "p_neither": 0,
-    "ev_pct": 21.2,
+    "ev_pct": -2.3,
     "tp_range": [
      21,
      28
     ],
-    "median_24h": -93.7,
-    "all_negative": false,
+    "median_24h": -91.3,
+    "all_negative": true,
     "default": {
      "ready": true,
      "runs": 10000,
@@ -132,16 +132,361 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 28.8,
-     "p_sl": 71.2,
+     "p_tp": 28.7,
+     "p_sl": 71.3,
      "p_both": 0,
      "p_neither": 0,
-     "ev_pct": -7.2,
+     "ev_pct": -7.4,
      "tp_range": [
       25,
       33
      ],
-     "median_24h": -93.7
+     "median_24h": -91.3
+    }
+   }
+  },
+  {
+   "address": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+   "symbol": "ZMASK",
+   "name": "The Mask Of Z",
+   "url": "https://dexscreener.com/solana/5flphffhbntbwgzbhbfz2dbiwxvztatxnrsamhvcgksu",
+   "dex": "pumpswap",
+   "quote": "ZEC",
+   "price": 0.00004653,
+   "mcap": 44881,
+   "liq": 18393,
+   "age_h": 36.9,
+   "chg_m5": 4.09,
+   "chg_h1": -13.96,
+   "chg_h24": -12.68,
+   "vol_h1": 4332,
+   "buys_h1": 42,
+   "sells_h1": 19,
+   "buys_m5": 5,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 45,
+   "verdict": "WAIT",
+   "reasons": [
+    "83% of trades in the last 5 min are buys",
+    "part of a hot theme right now: hold"
+   ],
+   "concerns": [
+    "safety check pending (next scan): cannot be a pick until checked"
+   ],
+   "red_flags": [],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://maskofz.com/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/maskofzx?s=11"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/MaskOfZx"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798770693823,
+   "buzz": null,
+   "themes": [
+    "hold"
+   ],
+   "odds": {
+    "ready": true,
+    "runs": 10000,
+    "similar": 60,
+    "plan": {
+     "tp": 1,
+     "sl": -0.2
+    },
+    "p_tp": 18.6,
+    "p_sl": 71.2,
+    "p_both": 0,
+    "p_neither": 10.1,
+    "ev_pct": -5.4,
+    "tp_range": [
+     16,
+     23
+    ],
+    "median_24h": -23.7,
+    "all_negative": true,
+    "default": {
+     "ready": true,
+     "runs": 10000,
+     "similar": 60,
+     "plan": {
+      "tp": 1,
+      "sl": -0.35
+     },
+     "p_tp": 22.3,
+     "p_sl": 54.7,
+     "p_both": 0,
+     "p_neither": 23.1,
+     "ev_pct": -5.1,
+     "tp_range": [
+      18,
+      27
+     ],
+     "median_24h": -23.7
+    }
+   }
+  },
+  {
+   "address": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+   "symbol": "Snape",
+   "name": "Black Snape",
+   "url": "https://dexscreener.com/solana/dvqumj4m3wk5rrnwaosg8tusvg3bpzutfhmramkkyszs",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.001324,
+   "mcap": 1269758,
+   "liq": 88444,
+   "age_h": 0,
+   "chg_m5": 3.88,
+   "chg_h1": 19.57,
+   "chg_h24": 237,
+   "vol_h1": 28159,
+   "buys_h1": 209,
+   "sells_h1": 197,
+   "buys_m5": 18,
+   "sells_m5": 33,
+   "holders": 8702,
+   "top10_pct": 22,
+   "score": 34,
+   "verdict": "WAIT",
+   "reasons": [
+    "volume is speeding up (2.0x the hourly pace)"
+   ],
+   "concerns": [
+    "sellers outnumber buyers right now (35% buys in 5 min)",
+    "10 linked insider wallet groups hold 14%"
+   ],
+   "red_flags": [],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798756042714,
+   "buzz": null,
+   "themes": [],
+   "odds": {
+    "ready": true,
+    "runs": 10000,
+    "similar": 60,
+    "plan": {
+     "tp": 0.5,
+     "sl": -0.2
+    },
+    "p_tp": 37.1,
+    "p_sl": 62.9,
+    "p_both": 0,
+    "p_neither": 0,
+    "ev_pct": -4.3,
+    "tp_range": [
+     33,
+     42
+    ],
+    "median_24h": -76.7,
+    "all_negative": true,
+    "default": {
+     "ready": true,
+     "runs": 10000,
+     "similar": 60,
+     "plan": {
+      "tp": 1,
+      "sl": -0.35
+     },
+     "p_tp": 23.8,
+     "p_sl": 69.3,
+     "p_both": 0,
+     "p_neither": 6.8,
+     "ev_pct": -11.5,
+     "tp_range": [
+      21,
+      28
+     ],
+     "median_24h": -76.7
+    }
+   }
+  },
+  {
+   "address": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
+   "symbol": "2027",
+   "name": "Year of the Goat",
+   "url": "https://dexscreener.com/solana/7nrgxknqcgdyptuke1kspsf1jx8rz61y9vjxngfaoqty",
+   "dex": "pumpswap",
+   "quote": "SOLC",
+   "price": 0.00007706,
+   "mcap": 76914,
+   "liq": 20494,
+   "age_h": 11.4,
+   "chg_m5": -6.96,
+   "chg_h1": -22.64,
+   "chg_h24": 198,
+   "vol_h1": 2858,
+   "buys_h1": 45,
+   "sells_h1": 36,
+   "buys_m5": 0,
+   "sells_m5": 5,
+   "holders": null,
+   "top10_pct": null,
+   "score": 33,
+   "verdict": "WAIT",
+   "reasons": [
+    "volume is speeding up (2.2x the hourly pace)"
+   ],
+   "concerns": [
+    "safety check pending (next scan): cannot be a pick until checked",
+    "sellers outnumber buyers right now (0% buys in 5 min)"
+   ],
+   "red_flags": [],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/YokaiCapital/status/2138664413544738992"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798737083483,
+   "buzz": null,
+   "themes": [],
+   "odds": {
+    "ready": true,
+    "runs": 10000,
+    "similar": 60,
+    "plan": {
+     "tp": 1,
+     "sl": -0.2
+    },
+    "p_tp": 19.3,
+    "p_sl": 80.7,
+    "p_both": 0,
+    "p_neither": 0,
+    "ev_pct": -8.9,
+    "tp_range": [
+     17,
+     23
+    ],
+    "median_24h": -90.8,
+    "all_negative": true,
+    "default": {
+     "ready": true,
+     "runs": 10000,
+     "similar": 60,
+     "plan": {
+      "tp": 1,
+      "sl": -0.35
+     },
+     "p_tp": 20.8,
+     "p_sl": 79.2,
+     "p_both": 0,
+     "p_neither": 0,
+     "ev_pct": -18.9,
+     "tp_range": [
+      18,
+      25
+     ],
+     "median_24h": -90.8
+    }
+   }
+  },
+  {
+   "address": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump",
+   "symbol": "ROKO",
+   "name": "Roko's Self-Improving Basilisk",
+   "url": "https://dexscreener.com/solana/fxq3i4sq3abyp1wt6wdrppwewd4p5s6sn449nb6fyvjl",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.0000207,
+   "mcap": 20702,
+   "liq": 8392,
+   "age_h": 2.3,
+   "chg_m5": -4.21,
+   "chg_h1": 55.76,
+   "chg_h24": -42.22,
+   "vol_h1": 20869,
+   "buys_h1": 943,
+   "sells_h1": 705,
+   "buys_m5": 38,
+   "sells_m5": 26,
+   "holders": 9118,
+   "top10_pct": 29.2,
+   "score": 29,
+   "verdict": "WAIT",
+   "reasons": [
+    "part of a hot theme right now: self, improving"
+   ],
+   "concerns": [
+    "volume is fading"
+   ],
+   "red_flags": [],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://sir.computer/#/pad/JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/sir_roko/status/2138802947316469994"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798766395421,
+   "buzz": null,
+   "themes": [
+    "self",
+    "improving"
+   ],
+   "odds": {
+    "ready": true,
+    "runs": 10000,
+    "similar": 60,
+    "plan": {
+     "tp": 0.3,
+     "sl": -0.2
+    },
+    "p_tp": 28.4,
+    "p_sl": 71.6,
+    "p_both": 0,
+    "p_neither": 0,
+    "ev_pct": -17,
+    "tp_range": [
+     25,
+     32
+    ],
+    "median_24h": -76.8,
+    "all_negative": true,
+    "default": {
+     "ready": true,
+     "runs": 10000,
+     "similar": 60,
+     "plan": {
+      "tp": 1,
+      "sl": -0.35
+     },
+     "p_tp": 8.3,
+     "p_sl": 88.4,
+     "p_both": 0,
+     "p_neither": 3.3,
+     "ev_pct": -34.3,
+     "tp_range": [
+      6,
+      12
+     ],
+     "median_24h": -76.8
     }
    }
   },
@@ -152,28 +497,28 @@
    "url": "https://dexscreener.com/solana/aifmhg7v2vbpwm5ggsv5pkgeyjhzqnydw9pnrubiaavc",
    "dex": "pumpswap",
    "quote": "MSFTx",
-   "price": 0.00008477,
-   "mcap": 82680,
-   "liq": 25271,
-   "age_h": 51.1,
-   "chg_m5": -11.82,
-   "chg_h1": 73.48,
-   "chg_h24": 188,
-   "vol_h1": 16780,
-   "buys_h1": 276,
-   "sells_h1": 184,
-   "buys_m5": 24,
-   "sells_m5": 12,
-   "holders": 2730,
-   "top10_pct": 30.4,
-   "score": 49,
+   "price": 0.00007776,
+   "mcap": 75843,
+   "liq": 24114,
+   "age_h": 51.4,
+   "chg_m5": -0.62,
+   "chg_h1": 66.94,
+   "chg_h24": 180,
+   "vol_h1": 17414,
+   "buys_h1": 287,
+   "sells_h1": 203,
+   "buys_m5": 3,
+   "sells_m5": 3,
+   "holders": 2727,
+   "top10_pct": 30.3,
+   "score": 29,
    "verdict": "WAIT",
    "reasons": [
-    "67% of trades in the last 5 min are buys",
-    "market cap up +76% since the radar first saw it",
+    "market cap up +62% since the radar first saw it",
     "part of a hot theme right now: inu"
    ],
    "concerns": [
+    "volume is fading",
     "10 linked insider wallet groups hold 12%"
    ],
    "red_flags": [],
@@ -193,16 +538,16 @@
      "tp": 1,
      "sl": -0.5
     },
-    "p_tp": 25.1,
-    "p_sl": 38.8,
+    "p_tp": 20.2,
+    "p_sl": 36.4,
     "p_both": 0,
-    "p_neither": 36.1,
-    "ev_pct": -4.1,
+    "p_neither": 43.4,
+    "ev_pct": -9.2,
     "tp_range": [
-     21,
-     29
+     16,
+     24
     ],
-    "median_24h": -26.9,
+    "median_24h": -22.8,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -212,143 +557,62 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 21,
-     "p_sl": 62.7,
+     "p_tp": 20.2,
+     "p_sl": 56.9,
      "p_both": 0,
-     "p_neither": 16.3,
-     "ev_pct": -10.4,
+     "p_neither": 22.9,
+     "ev_pct": -9.8,
      "tp_range": [
-      17,
-      25
+      16,
+      24
      ],
-     "median_24h": -26.9
+     "median_24h": -22.8
     }
    }
   },
   {
-   "address": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
-   "symbol": "Snape",
-   "name": "Black Snape",
-   "url": "https://dexscreener.com/solana/dvqumj4m3wk5rrnwaosg8tusvg3bpzutfhmramkkyszs",
+   "address": "FcAJuKWUfN4usNfaM9CfpBDw5SRpSzbaeTpqaj35pump",
+   "symbol": "sapijiju",
+   "name": "Eat Children",
+   "url": "https://dexscreener.com/solana/e8wkijwgbs4jutyjwypuvvxsrbefddm4f1s22qx62qro",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00124,
-   "mcap": 1189599,
-   "liq": 85557,
-   "age_h": 0,
-   "chg_m5": 2.82,
-   "chg_h1": 17.47,
-   "chg_h24": 212,
-   "vol_h1": 12498,
-   "buys_h1": 176,
-   "sells_h1": 122,
-   "buys_m5": 49,
-   "sells_m5": 21,
-   "holders": 8668,
-   "top10_pct": 21.9,
-   "score": 44,
+   "price": 0.00003998,
+   "mcap": 37830,
+   "liq": 12215,
+   "age_h": 121.3,
+   "chg_m5": 1.76,
+   "chg_h1": -10.3,
+   "chg_h24": 234,
+   "vol_h1": 1388,
+   "buys_h1": 50,
+   "sells_h1": 27,
+   "buys_m5": 3,
+   "sells_m5": 2,
+   "holders": null,
+   "top10_pct": null,
+   "score": 28,
    "verdict": "WAIT",
    "reasons": [
-    "70% of trades in the last 5 min are buys",
-    "volume is speeding up (1.7x the hourly pace)"
+    "60% of trades in the last 5 min are buys"
    ],
    "concerns": [
-    "10 linked insider wallet groups hold 13%"
+    "safety check pending (next scan): cannot be a pick until checked"
    ],
-   "red_flags": [],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798756042714,
-   "buzz": null,
-   "themes": [],
-   "odds": {
-    "ready": true,
-    "runs": 10000,
-    "similar": 60,
-    "plan": {
-     "tp": 2,
-     "sl": -0.2
-    },
-    "p_tp": 13,
-    "p_sl": 82.6,
-    "p_both": 0,
-    "p_neither": 4.5,
-    "ev_pct": -0.1,
-    "tp_range": [
-     11,
-     16
-    ],
-    "median_24h": -98.2,
-    "all_negative": true,
-    "default": {
-     "ready": true,
-     "runs": 10000,
-     "similar": 60,
-     "plan": {
-      "tp": 1,
-      "sl": -0.35
-     },
-     "p_tp": 25.9,
-     "p_sl": 70.2,
-     "p_both": 0,
-     "p_neither": 3.9,
-     "ev_pct": -9.5,
-     "tp_range": [
-      23,
-      30
-     ],
-     "median_24h": -98.2
-    }
-   }
-  },
-  {
-   "address": "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY",
-   "symbol": "AGI",
-   "name": "Artificial Giga Inu",
-   "url": "https://dexscreener.com/solana/9l3fsvuq2bkpwahxsjo1rb95fttsdtxve9mqbqubph4s",
-   "dex": "raydium",
-   "quote": "FRONTIER",
-   "price": 0.00002325,
-   "mcap": 23257,
-   "liq": 10258,
-   "age_h": 75.3,
-   "chg_m5": 10.13,
-   "chg_h1": -21.95,
-   "chg_h24": 88.26,
-   "vol_h1": 6219,
-   "buys_h1": 110,
-   "sells_h1": 64,
-   "buys_m5": 5,
-   "sells_m5": 4,
-   "holders": 1062,
-   "top10_pct": 29.2,
-   "score": 35,
-   "verdict": "WAIT",
-   "reasons": [
-    "part of a hot theme right now: inu"
-   ],
-   "concerns": [],
    "red_flags": [],
    "links": [
     {
-     "type": "Website",
-     "url": "https://www.artificialgigainusol.xyz/"
-    },
-    {
      "type": "twitter",
-     "url": "https://x.com/agionsf"
+     "url": "https://x.com/pfeatschildren"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798768115047,
+   "first_seen": 1798760344965,
    "buzz": null,
-   "themes": [
-    "inu"
-   ],
+   "themes": [],
    "odds": {
     "ready": true,
     "runs": 10000,
@@ -357,16 +621,16 @@
      "tp": 1,
      "sl": -0.5
     },
-    "p_tp": 25.8,
-    "p_sl": 36.1,
+    "p_tp": 25.5,
+    "p_sl": 31.5,
     "p_both": 0,
-    "p_neither": 38.2,
-    "ev_pct": -1.3,
+    "p_neither": 43,
+    "ev_pct": -1,
     "tp_range": [
-     23,
-     29
+     21,
+     31
     ],
-    "median_24h": -23.4,
+    "median_24h": -26.1,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -377,15 +641,15 @@
       "sl": -0.35
      },
      "p_tp": 22.6,
-     "p_sl": 53.8,
+     "p_sl": 50.9,
      "p_both": 0,
-     "p_neither": 23.6,
-     "ev_pct": -4.2,
+     "p_neither": 26.5,
+     "ev_pct": -4.4,
      "tp_range": [
-      20,
-      27
+      19,
+      28
      ],
-     "median_24h": -23.4
+     "median_24h": -26.1
     }
    }
   },
@@ -396,25 +660,28 @@
    "url": "https://dexscreener.com/solana/9cahmwcvdawdy9dyeyttaamgdjwazdgj4mrkizknr2d4",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00003956,
-   "mcap": 39503,
-   "liq": 13390,
-   "age_h": 17.9,
-   "chg_m5": 10.27,
-   "chg_h1": 23.1,
-   "chg_h24": 48.48,
-   "vol_h1": 4546,
-   "buys_h1": 129,
-   "sells_h1": 130,
-   "buys_m5": 20,
-   "sells_m5": 16,
+   "price": 0.00003667,
+   "mcap": 36619,
+   "liq": 12854,
+   "age_h": 18.2,
+   "chg_m5": 0.87,
+   "chg_h1": 3.64,
+   "chg_h24": 37.64,
+   "vol_h1": 3917,
+   "buys_h1": 113,
+   "sells_h1": 120,
+   "buys_m5": 7,
+   "sells_m5": 3,
    "holders": null,
    "top10_pct": null,
-   "score": 35,
+   "score": 27,
    "verdict": "WAIT",
-   "reasons": [],
+   "reasons": [
+    "70% of trades in the last 5 min are buys"
+   ],
    "concerns": [
-    "safety check pending (next scan): cannot be a pick until checked"
+    "safety check pending (next scan): cannot be a pick until checked",
+    "volume is fading"
    ],
    "red_flags": [],
    "links": [
@@ -442,16 +709,16 @@
      "tp": 0.3,
      "sl": -0.2
     },
-    "p_tp": 34.2,
-    "p_sl": 65.8,
+    "p_tp": 35.7,
+    "p_sl": 64.4,
     "p_both": 0,
     "p_neither": 0,
-    "ev_pct": -13.5,
+    "ev_pct": -12.6,
     "tp_range": [
      31,
-     39
+     41
     ],
-    "median_24h": -53.4,
+    "median_24h": -52.9,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -461,99 +728,16 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 19,
-     "p_sl": 72.5,
+     "p_tp": 16.8,
+     "p_sl": 76.6,
      "p_both": 0,
-     "p_neither": 8.5,
-     "ev_pct": -17.5,
+     "p_neither": 6.5,
+     "ev_pct": -21.5,
      "tp_range": [
-      16,
-      23
+      14,
+      22
      ],
-     "median_24h": -53.4
-    }
-   }
-  },
-  {
-   "address": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
-   "symbol": "Optimi",
-   "name": "Optimi",
-   "url": "https://dexscreener.com/solana/hn3jeumzv9vtxvy697khhjtpndhibef7yxxugmmaekec",
-   "dex": "pumpswap",
-   "quote": "TSLAx",
-   "price": 0.00004077,
-   "mcap": 40705,
-   "liq": 17739,
-   "age_h": 7.2,
-   "chg_m5": 4.55,
-   "chg_h1": -36.56,
-   "chg_h24": -14.1,
-   "vol_h1": 10458,
-   "buys_h1": 141,
-   "sells_h1": 138,
-   "buys_m5": 40,
-   "sells_m5": 15,
-   "holders": 4785,
-   "top10_pct": 18.4,
-   "score": 28,
-   "verdict": "WAIT",
-   "reasons": [
-    "73% of trades in the last 5 min are buys"
-   ],
-   "concerns": [
-    "10 linked insider wallet groups hold 7%"
-   ],
-   "red_flags": [],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/elonmusk/status/2138723985147982294"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798749163800,
-   "buzz": null,
-   "themes": [],
-   "odds": {
-    "ready": true,
-    "runs": 10000,
-    "similar": 60,
-    "plan": {
-     "tp": 1,
-     "sl": -0.2
-    },
-    "p_tp": 22,
-    "p_sl": 78,
-    "p_both": 0,
-    "p_neither": 0,
-    "ev_pct": -5.5,
-    "tp_range": [
-     19,
-     25
-    ],
-    "median_24h": -86.7,
-    "all_negative": true,
-    "default": {
-     "ready": true,
-     "runs": 10000,
-     "similar": 60,
-     "plan": {
-      "tp": 1,
-      "sl": -0.35
-     },
-     "p_tp": 23.8,
-     "p_sl": 74.6,
-     "p_both": 0,
-     "p_neither": 1.7,
-     "ev_pct": -13.5,
-     "tp_range": [
-      21,
-      26
-     ],
-     "median_24h": -86.7
+     "median_24h": -52.9
     }
    }
   },
@@ -564,26 +748,27 @@
    "url": "https://dexscreener.com/solana/27ivcgkrjwtgzykmh4vbt8x6ndih41ynmjvjys3g7pto",
    "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.00002014,
-   "mcap": 20141,
+   "price": 0.00002156,
+   "mcap": 21564,
    "liq": null,
-   "age_h": 36.3,
-   "chg_m5": -6.76,
-   "chg_h1": 5.48,
-   "chg_h24": 161,
-   "vol_h1": 10608,
-   "buys_h1": 200,
-   "sells_h1": 148,
-   "buys_m5": 16,
-   "sells_m5": 13,
-   "holders": 325,
-   "top10_pct": 25.6,
-   "score": 27,
+   "age_h": 36.5,
+   "chg_m5": -1.88,
+   "chg_h1": 23.02,
+   "chg_h24": 149,
+   "vol_h1": 12375,
+   "buys_h1": 214,
+   "sells_h1": 180,
+   "buys_m5": 17,
+   "sells_m5": 26,
+   "holders": 349,
+   "top10_pct": 25.9,
+   "score": 23,
    "verdict": "WAIT",
    "reasons": [
     "part of a hot theme right now: inu"
    ],
    "concerns": [
+    "sellers outnumber buyers right now (40% buys in 5 min)",
     "still on the pump.fun bonding curve (no open pool yet)"
    ],
    "red_flags": [],
@@ -615,16 +800,16 @@
      "tp": 2,
      "sl": -0.2
     },
-    "p_tp": 9,
-    "p_sl": 87.6,
+    "p_tp": 8.7,
+    "p_sl": 86.1,
     "p_both": 0,
-    "p_neither": 3.4,
-    "ev_pct": -9.5,
+    "p_neither": 5.2,
+    "ev_pct": -9.6,
     "tp_range": [
      7,
      12
     ],
-    "median_24h": -70.9,
+    "median_24h": -72.8,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -634,61 +819,143 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 15.3,
-     "p_sl": 82.8,
+     "p_tp": 14.8,
+     "p_sl": 81.5,
      "p_both": 0,
-     "p_neither": 2,
-     "ev_pct": -25.6,
+     "p_neither": 3.8,
+     "ev_pct": -25.3,
      "tp_range": [
-      12,
+      11,
       19
      ],
-     "median_24h": -70.9
+     "median_24h": -72.8
     }
    }
   },
   {
-   "address": "FcAJuKWUfN4usNfaM9CfpBDw5SRpSzbaeTpqaj35pump",
-   "symbol": "sapijiju",
-   "name": "Eat Children",
-   "url": "https://dexscreener.com/solana/e8wkijwgbs4jutyjwypuvvxsrbefddm4f1s22qx62qro",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00003906,
-   "mcap": 36961,
-   "liq": 12068,
-   "age_h": 121.1,
-   "chg_m5": -2.88,
-   "chg_h1": -15.35,
-   "chg_h24": 226,
-   "vol_h1": 1162,
-   "buys_h1": 45,
-   "sells_h1": 27,
-   "buys_m5": 0,
-   "sells_m5": 3,
+   "address": "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY",
+   "symbol": "AGI",
+   "name": "Artificial Giga Inu",
+   "url": "https://dexscreener.com/solana/9l3fsvuq2bkpwahxsjo1rb95fttsdtxve9mqbqubph4s",
+   "dex": "raydium",
+   "quote": "FRONTIER",
+   "price": 0.00002269,
+   "mcap": 22694,
+   "liq": 10127,
+   "age_h": 75.5,
+   "chg_m5": -1.05,
+   "chg_h1": -19.11,
+   "chg_h24": 83.7,
+   "vol_h1": 5747,
+   "buys_h1": 101,
+   "sells_h1": 66,
+   "buys_m5": 5,
+   "sells_m5": 11,
    "holders": null,
    "top10_pct": null,
-   "score": 27,
+   "score": 20,
    "verdict": "WAIT",
    "reasons": [
-    "volume is speeding up (1.6x the hourly pace)"
+    "part of a hot theme right now: inu"
    ],
    "concerns": [
     "safety check pending (next scan): cannot be a pick until checked",
-    "sellers outnumber buyers right now (0% buys in 5 min)"
+    "sellers outnumber buyers right now (31% buys in 5 min)"
    ],
    "red_flags": [],
    "links": [
     {
+     "type": "Website",
+     "url": "https://www.artificialgigainusol.xyz/"
+    },
+    {
      "type": "twitter",
-     "url": "https://x.com/pfeatschildren"
+     "url": "https://x.com/agionsf"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798760344965,
+   "first_seen": 1798768115047,
+   "buzz": null,
+   "themes": [
+    "inu"
+   ],
+   "odds": {
+    "ready": true,
+    "runs": 10000,
+    "similar": 60,
+    "plan": {
+     "tp": 0.3,
+     "sl": -0.35
+    },
+    "p_tp": 42.9,
+    "p_sl": 48.7,
+    "p_both": 0,
+    "p_neither": 8.4,
+    "ev_pct": -13.3,
+    "tp_range": [
+     38,
+     48
+    ],
+    "median_24h": -30.9,
+    "all_negative": true,
+    "default": {
+     "ready": true,
+     "runs": 10000,
+     "similar": 60,
+     "plan": {
+      "tp": 1,
+      "sl": -0.35
+     },
+     "p_tp": 14.3,
+     "p_sl": 60.3,
+     "p_both": 0,
+     "p_neither": 25.5,
+     "ev_pct": -16.3,
+     "tp_range": [
+      12,
+      18
+     ],
+     "median_24h": -30.9
+    }
+   }
+  },
+  {
+   "address": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
+   "symbol": "WORTHLESS",
+   "name": "Worthless Coin",
+   "url": "https://dexscreener.com/solana/eqeusehwzr1htl3qx1kxk6zy9de7umz7u5canqmxwkgd",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.0000271,
+   "mcap": 25443,
+   "liq": 10208,
+   "age_h": 42.6,
+   "chg_m5": -1.36,
+   "chg_h1": -7.46,
+   "chg_h24": -46.18,
+   "vol_h1": 1443,
+   "buys_h1": 32,
+   "sells_h1": 29,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 15,
+   "verdict": "WAIT",
+   "reasons": [],
+   "concerns": [
+    "safety check pending (next scan): cannot be a pick until checked",
+    "sellers outnumber buyers right now (0% buys in 5 min)",
+    "volume is fading"
+   ],
+   "red_flags": [],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798708670216,
    "buzz": null,
    "themes": [],
    "odds": {
@@ -699,16 +966,16 @@
      "tp": 0.3,
      "sl": -0.35
     },
-    "p_tp": 45.8,
-    "p_sl": 40.8,
+    "p_tp": 43,
+    "p_sl": 47.2,
     "p_both": 0,
-    "p_neither": 13.3,
-    "ev_pct": -9.6,
+    "p_neither": 9.8,
+    "ev_pct": -13.8,
     "tp_range": [
-     41,
-     52
+     39,
+     48
     ],
-    "median_24h": -14.8,
+    "median_24h": -30.5,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -718,16 +985,16 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 12.9,
-     "p_sl": 49.2,
+     "p_tp": 9.1,
+     "p_sl": 58.9,
      "p_both": 0,
-     "p_neither": 37.9,
-     "ev_pct": -11.3,
+     "p_neither": 32,
+     "ev_pct": -20.9,
      "tp_range": [
-      11,
-      16
+      7,
+      11
      ],
-     "median_24h": -14.8
+     "median_24h": -30.5
     }
    }
   },
@@ -738,26 +1005,26 @@
    "url": "https://dexscreener.com/solana/8hqmhw8ragq9dfkqgjvr7qtr9wgaug5mazyw3963phl8",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.001149,
-   "mcap": 1110304,
-   "liq": 88741,
-   "age_h": 46.5,
-   "chg_m5": -1.81,
-   "chg_h1": 5.58,
-   "chg_h24": -32.6,
-   "vol_h1": 25828,
-   "buys_h1": 244,
-   "sells_h1": 375,
-   "buys_m5": 37,
+   "price": 0.001191,
+   "mcap": 1150846,
+   "liq": 90349,
+   "age_h": 46.7,
+   "chg_m5": -0.26,
+   "chg_h1": 2.26,
+   "chg_h24": -37.93,
+   "vol_h1": 22150,
+   "buys_h1": 209,
+   "sells_h1": 258,
+   "buys_m5": 2,
    "sells_m5": 10,
-   "holders": 14930,
+   "holders": 14931,
    "top10_pct": 16.4,
-   "score": 24,
+   "score": 14,
    "verdict": "WAIT",
-   "reasons": [
-    "79% of trades in the last 5 min are buys"
-   ],
+   "reasons": [],
    "concerns": [
+    "sellers outnumber buyers right now (17% buys in 5 min)",
+    "volume is fading",
     "10 linked insider wallet groups hold 14%"
    ],
    "red_flags": [],
@@ -772,19 +1039,19 @@
     "runs": 10000,
     "similar": 60,
     "plan": {
-     "tp": 0.5,
+     "tp": 2,
      "sl": -0.35
     },
-    "p_tp": 40.1,
-    "p_sl": 45.8,
+    "p_tp": 4.5,
+    "p_sl": 49.6,
     "p_both": 0,
-    "p_neither": 14.1,
-    "ev_pct": -3.6,
+    "p_neither": 45.9,
+    "ev_pct": -9.3,
     "tp_range": [
-     36,
-     46
+     3,
+     7
     ],
-    "median_24h": -22.5,
+    "median_24h": -18.4,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -794,53 +1061,60 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 11,
-     "p_sl": 53.7,
+     "p_tp": 8.6,
+     "p_sl": 48.2,
      "p_both": 0,
-     "p_neither": 35.2,
-     "ev_pct": -11.2,
+     "p_neither": 43.2,
+     "ev_pct": -11.6,
      "tp_range": [
-      8,
-      14
+      6,
+      12
      ],
-     "median_24h": -22.5
+     "median_24h": -18.4
     }
    }
   },
   {
-   "address": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
-   "symbol": "ZEC",
-   "name": "Zesty Estrogenic Chud",
-   "url": "https://dexscreener.com/solana/2waagw3wrk1rpqhu2rc3rqnmaempjzu7gsgzlivtemk6",
-   "dex": "raydium",
-   "quote": "ZEC",
-   "price": 0.00004384,
-   "mcap": 43844,
-   "liq": 15983,
-   "age_h": 59.2,
-   "chg_m5": 0,
-   "chg_h1": 2.26,
-   "chg_h24": -53.69,
-   "vol_h1": 2188,
-   "buys_h1": 46,
-   "sells_h1": 21,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 18,
+   "address": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
+   "symbol": "Optimi",
+   "name": "Optimi",
+   "url": "https://dexscreener.com/solana/hn3jeumzv9vtxvy697khhjtpndhibef7yxxugmmaekec",
+   "dex": "pumpswap",
+   "quote": "TSLAx",
+   "price": 0.00004057,
+   "mcap": 40509,
+   "liq": 17698,
+   "age_h": 7.4,
+   "chg_m5": 0.04,
+   "chg_h1": -31.16,
+   "chg_h24": -14.52,
+   "vol_h1": 10546,
+   "buys_h1": 200,
+   "sells_h1": 137,
+   "buys_m5": 4,
+   "sells_m5": 13,
+   "holders": 4776,
+   "top10_pct": 18.4,
+   "score": 13,
    "verdict": "WAIT",
    "reasons": [],
    "concerns": [
-    "safety check pending (next scan): cannot be a pick until checked",
-    "sellers outnumber buyers right now (0% buys in 5 min)",
-    "volume is fading"
+    "sellers outnumber buyers right now (24% buys in 5 min)",
+    "volume is fading",
+    "10 linked insider wallet groups hold 8%"
    ],
    "red_flags": [],
-   "links": [],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/elonmusk/status/2138723985147982294"
+    }
+   ],
    "boost": 0,
-   "sources": [],
-   "first_seen": 1798734491211,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798749163800,
    "buzz": null,
    "themes": [],
    "odds": {
@@ -848,19 +1122,19 @@
     "runs": 10000,
     "similar": 60,
     "plan": {
-     "tp": 0.3,
-     "sl": -0.35
+     "tp": 2,
+     "sl": -0.2
     },
-    "p_tp": 44.5,
-    "p_sl": 44.4,
+    "p_tp": 7.2,
+    "p_sl": 90.2,
     "p_both": 0,
-    "p_neither": 11.1,
-    "ev_pct": -11.8,
+    "p_neither": 2.6,
+    "ev_pct": -16.5,
     "tp_range": [
-     41,
-     50
+     6,
+     10
     ],
-    "median_24h": -28.2,
+    "median_24h": -78.3,
     "all_negative": true,
     "default": {
      "ready": true,
@@ -870,18 +1144,66 @@
       "tp": 1,
       "sl": -0.35
      },
-     "p_tp": 12.4,
-     "p_sl": 54.1,
+     "p_tp": 12.5,
+     "p_sl": 83.5,
      "p_both": 0,
-     "p_neither": 33.5,
-     "ev_pct": -15.9,
+     "p_neither": 4,
+     "ev_pct": -29.3,
      "tp_range": [
       10,
       16
      ],
-     "median_24h": -28.2
+     "median_24h": -78.3
     }
    }
+  },
+  {
+   "address": "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump",
+   "symbol": "GIRL",
+   "name": "First Girl Coin of 2027",
+   "url": "https://dexscreener.com/solana/6mwc1eruc6mgaj7pq9cz7nct2twvpog5ue1fbrnglb9u",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00001163,
+   "mcap": 11621,
+   "liq": 5974,
+   "age_h": 0.7,
+   "chg_m5": -3.43,
+   "chg_h1": -55.66,
+   "chg_h24": -55.66,
+   "vol_h1": 65033,
+   "buys_h1": 1373,
+   "sells_h1": 1438,
+   "buys_m5": 20,
+   "sells_m5": 20,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $11,621 is below $15,000: too early to tell a launch from a dud",
+    "liquidity $5,974 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://www.twitch.tv/hien"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/hienlovesu"
+    }
+   ],
+   "boost": 30,
+   "sources": [
+    "new profile",
+    "paid boost"
+   ],
+   "first_seen": 1798774132491,
+   "buzz": null,
+   "themes": []
   },
   {
    "address": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
@@ -890,20 +1212,20 @@
    "url": "https://dexscreener.com/solana/a1fbefbwqvu61wqd4gukjtq1ygynrnk5eezb9awzegxl",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00005295,
-   "mcap": 52956,
-   "liq": 15145,
-   "age_h": 3,
-   "chg_m5": -16.77,
-   "chg_h1": 13.7,
-   "chg_h24": 116,
-   "vol_h1": 74729,
-   "buys_h1": 967,
-   "sells_h1": 1755,
-   "buys_m5": 17,
-   "sells_m5": 51,
-   "holders": 3002,
-   "top10_pct": 28.2,
+   "price": 0.00003398,
+   "mcap": 33985,
+   "liq": 11959,
+   "age_h": 3.2,
+   "chg_m5": -22.16,
+   "chg_h1": -56.6,
+   "chg_h24": 38.67,
+   "vol_h1": 60255,
+   "buys_h1": 859,
+   "sells_h1": 1149,
+   "buys_m5": 47,
+   "sells_m5": 87,
+   "holders": 2994,
+   "top10_pct": 28.3,
    "score": 0,
    "verdict": "SKIP",
    "reasons": [],
@@ -927,7 +1249,59 @@
    ],
    "first_seen": 1798768974458,
    "buzz": null,
-   "themes": []
+   "themes": [
+    "grok"
+   ]
+  },
+  {
+   "address": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump",
+   "symbol": "XRS",
+   "name": "XerisPad",
+   "url": "https://dexscreener.com/solana/3cd9bcd8xk1jpbstbyaz3f5i21lndsekvvx2pzszf2oh",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000001671,
+   "mcap": 1670,
+   "liq": 1605,
+   "age_h": 0.5,
+   "chg_m5": -1.27,
+   "chg_h1": -93.17,
+   "chg_h24": -93.17,
+   "vol_h1": 47685,
+   "buys_h1": 850,
+   "sells_h1": 965,
+   "buys_m5": 1,
+   "sells_m5": 4,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,670 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 93% in 24h",
+    "liquidity $1,605 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://xerispad.xyz/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/xeriscoin"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798773272833,
+   "buzz": null,
+   "themes": [
+    "pumpfun"
+   ]
   },
   {
    "address": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
@@ -936,20 +1310,20 @@
    "url": "https://dexscreener.com/solana/bsxm5nedzdfv3cdpv9ak59fzx2c1sskf87r4gkx5c1ja",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000634,
-   "mcap": 633476,
-   "liq": 61672,
-   "age_h": 11.9,
-   "chg_m5": -0.84,
-   "chg_h1": -8.49,
-   "chg_h24": 2339,
-   "vol_h1": 59741,
-   "buys_h1": 631,
-   "sells_h1": 674,
-   "buys_m5": 20,
-   "sells_m5": 41,
-   "holders": 10632,
-   "top10_pct": 21.7,
+   "price": 0.0006463,
+   "mcap": 645701,
+   "liq": 62269,
+   "age_h": 12.1,
+   "chg_m5": 0.8,
+   "chg_h1": 8.15,
+   "chg_h24": 2387,
+   "vol_h1": 44404,
+   "buys_h1": 513,
+   "sells_h1": 566,
+   "buys_m5": 15,
+   "sells_m5": 18,
+   "holders": 10650,
+   "top10_pct": 21.5,
    "score": 0,
    "verdict": "SKIP",
    "reasons": [],
@@ -976,167 +1350,25 @@
    "themes": []
   },
   {
-   "address": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump",
-   "symbol": "XRS",
-   "name": "XerisPad",
-   "url": "https://dexscreener.com/solana/3cd9bcd8xk1jpbstbyaz3f5i21lndsekvvx2pzszf2oh",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.0000023,
-   "mcap": 2297,
-   "liq": 2070,
-   "age_h": 0.3,
-   "chg_m5": -67.44,
-   "chg_h1": -90.61,
-   "chg_h24": -90.61,
-   "vol_h1": 47349,
-   "buys_h1": 832,
-   "sells_h1": 925,
-   "buys_m5": 55,
-   "sells_m5": 128,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $2,297 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 91% in 24h",
-    "liquidity $2,070 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://xerispad.xyz/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/xeriscoin"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798773272833,
-   "buzz": null,
-   "themes": [
-    "pumpfun"
-   ]
-  },
-  {
-   "address": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
-   "symbol": "SAM",
-   "name": "Self Aware Meme",
-   "url": "https://dexscreener.com/solana/c2rqlk5rsfwt9wj5vrmmus5ncffaeedt1dttteqh3jwp",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.0002367,
-   "mcap": 236421,
-   "liq": 36268,
-   "age_h": 15.9,
-   "chg_m5": -0.59,
-   "chg_h1": 0.96,
-   "chg_h24": 830,
-   "vol_h1": 39242,
-   "buys_h1": 1819,
-   "sells_h1": 1020,
-   "buys_m5": 158,
-   "sells_m5": 58,
-   "holders": 203977,
-   "top10_pct": 20.6,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "10 linked wallet groups hold 21% (likely bundled launch)"
-   ],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/selfawarememe_"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798721548638,
-   "buzz": null,
-   "themes": [
-    "self"
-   ]
-  },
-  {
-   "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-   "symbol": "faucet",
-   "name": "self-replicating faucet",
-   "url": "https://dexscreener.com/solana/dlq3s9mt8lwdmbrphaan8ke9sdfxj1t5tqc6yfw9opg2",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.0001835,
-   "mcap": 183519,
-   "liq": 32915,
-   "age_h": 20.9,
-   "chg_m5": -3.96,
-   "chg_h1": 18.07,
-   "chg_h24": 608,
-   "vol_h1": 28410,
-   "buys_h1": 630,
-   "sells_h1": 766,
-   "buys_m5": 48,
-   "sells_m5": 37,
-   "holders": 261033,
-   "top10_pct": 15.9,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "10 linked wallet groups hold 31% (likely bundled launch)"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://sir.computer/#/pad/8naiwbet3mb4"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/sr_faucet"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798698261434,
-   "buzz": null,
-   "themes": [
-    "self"
-   ]
-  },
-  {
    "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
    "symbol": "2027",
    "name": "Live Until 2027",
    "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.0005059,
-   "mcap": 486242,
-   "liq": 65920,
-   "age_h": 95.5,
-   "chg_m5": -10.41,
-   "chg_h1": 7.52,
-   "chg_h24": -50.04,
-   "vol_h1": 27445,
-   "buys_h1": 245,
-   "sells_h1": 241,
-   "buys_m5": 25,
-   "sells_m5": 30,
-   "holders": 31461,
+   "price": 0.0005888,
+   "mcap": 565939,
+   "liq": 71188,
+   "age_h": 95.8,
+   "chg_m5": 5.6,
+   "chg_h1": 25.98,
+   "chg_h24": -38.81,
+   "vol_h1": 36158,
+   "buys_h1": 320,
+   "sells_h1": 308,
+   "buys_m5": 29,
+   "sells_m5": 22,
+   "holders": 31431,
    "top10_pct": 12.2,
    "score": 0,
    "verdict": "SKIP",
@@ -1171,24 +1403,116 @@
    ]
   },
   {
-   "address": "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump",
-   "symbol": "GI",
-   "name": "Grok Inu",
-   "url": "https://dexscreener.com/solana/aaqng4fp6xrvt671fwv94ck9thbsnkmylvkrdhlzwmjk",
+   "address": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+   "symbol": "SAM",
+   "name": "Self Aware Meme",
+   "url": "https://dexscreener.com/solana/c2rqlk5rsfwt9wj5vrmmus5ncffaeedt1dttteqh3jwp",
    "dex": "pumpswap",
-   "quote": "SPCX",
-   "price": 0.000007028,
-   "mcap": 7029,
-   "liq": 5589,
-   "age_h": 1.4,
-   "chg_m5": -33.48,
-   "chg_h1": -24.08,
-   "chg_h24": -84.16,
-   "vol_h1": 25813,
-   "buys_h1": 538,
-   "sells_h1": 391,
-   "buys_m5": 15,
-   "sells_m5": 20,
+   "quote": "SOL",
+   "price": 0.0002304,
+   "mcap": 230144,
+   "liq": 35772,
+   "age_h": 16.2,
+   "chg_m5": 3.37,
+   "chg_h1": -6.55,
+   "chg_h24": 805,
+   "vol_h1": 36083,
+   "buys_h1": 1916,
+   "sells_h1": 1002,
+   "buys_m5": 160,
+   "sells_m5": 50,
+   "holders": 204627,
+   "top10_pct": 20.6,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "10 linked wallet groups hold 21% (likely bundled launch)"
+   ],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/selfawarememe_"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798721548638,
+   "buzz": null,
+   "themes": [
+    "self"
+   ]
+  },
+  {
+   "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "symbol": "faucet",
+   "name": "self-replicating faucet",
+   "url": "https://dexscreener.com/solana/dlq3s9mt8lwdmbrphaan8ke9sdfxj1t5tqc6yfw9opg2",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.0001718,
+   "mcap": 171853,
+   "liq": 31836,
+   "age_h": 21.1,
+   "chg_m5": -6.92,
+   "chg_h1": 2.05,
+   "chg_h24": 563,
+   "vol_h1": 35652,
+   "buys_h1": 749,
+   "sells_h1": 907,
+   "buys_m5": 40,
+   "sells_m5": 39,
+   "holders": 261033,
+   "top10_pct": 17.1,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "10 linked wallet groups hold 31% (likely bundled launch)"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://sir.computer/#/pad/8naiwbet3mb4"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/sr_faucet"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798698261434,
+   "buzz": null,
+   "themes": [
+    "self"
+   ]
+  },
+  {
+   "address": "Gu2gbDeRH5SZNL8sVAfwFqo2PAMosQkUPkSPsc5Lpump",
+   "symbol": "MMI",
+   "name": "Market Maker Intelligence",
+   "url": "https://dexscreener.com/solana/8vtxr1a7kyc3m7mzxgs2jdfda172zlwhqsw1cwyp6v3a",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000005155,
+   "mcap": 5156,
+   "liq": null,
+   "age_h": 0.1,
+   "chg_m5": -43.79,
+   "chg_h1": 196,
+   "chg_h24": 196,
+   "vol_h1": 34265,
+   "buys_h1": 608,
+   "sells_h1": 449,
+   "buys_m5": 247,
+   "sells_m5": 230,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1196,9 +1520,99 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $7,029 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 84% in 24h",
-    "liquidity $5,589 is too thin to exit"
+    "market cap $5,156 is below $15,000: too early to tell a launch from a dud"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://mmi.fun"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/LaunchOnMMI"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798774132491,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+   "symbol": "DIABLO",
+   "name": "DIABLO by Grok5",
+   "url": "https://dexscreener.com/solana/7fd6ehjj8k6ruqk9xps8olduaffmcsrk65pcch5zgexq",
+   "dex": "pumpfun",
+   "quote": "SPCX",
+   "price": 0.00000778,
+   "mcap": 7780,
+   "liq": null,
+   "age_h": 0.4,
+   "chg_m5": 2,
+   "chg_h1": 119,
+   "chg_h24": 119,
+   "vol_h1": 26457,
+   "buys_h1": 431,
+   "sells_h1": 293,
+   "buys_m5": 22,
+   "sells_m5": 14,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $7,780 is below $15,000: too early to tell a launch from a dud"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://diablogrok5.com"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798774132491,
+   "buzz": null,
+   "themes": [
+    "grok"
+   ]
+  },
+  {
+   "address": "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump",
+   "symbol": "GI",
+   "name": "Grok Inu",
+   "url": "https://dexscreener.com/solana/aaqng4fp6xrvt671fwv94ck9thbsnkmylvkrdhlzwmjk",
+   "dex": "pumpswap",
+   "quote": "SPCX",
+   "price": 0.00000984,
+   "mcap": 9840,
+   "liq": 6973,
+   "age_h": 1.6,
+   "chg_m5": 6.89,
+   "chg_h1": 44.45,
+   "chg_h24": -77.82,
+   "vol_h1": 19826,
+   "buys_h1": 397,
+   "sells_h1": 252,
+   "buys_m5": 24,
+   "sells_m5": 14,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $9,840 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 78% in 24h",
+    "liquidity $6,973 is too thin to exit"
    ],
    "links": [
     {
@@ -1217,56 +1631,8 @@
    "first_seen": 1798768974458,
    "buzz": null,
    "themes": [
-    "inu"
-   ]
-  },
-  {
-   "address": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump",
-   "symbol": "ROKO",
-   "name": "Roko's Self-Improving Basilisk",
-   "url": "https://dexscreener.com/solana/fxq3i4sq3abyp1wt6wdrppwewd4p5s6sn449nb6fyvjl",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00001787,
-   "mcap": 17878,
-   "liq": 7727,
-   "age_h": 2.1,
-   "chg_m5": -17.36,
-   "chg_h1": 6.24,
-   "chg_h24": -50.1,
-   "vol_h1": 19440,
-   "buys_h1": 888,
-   "sells_h1": 678,
-   "buys_m5": 33,
-   "sells_m5": 40,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "liquidity $7,727 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://sir.computer/#/pad/JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/sir_roko/status/2138802947316469994"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798766395421,
-   "buzz": null,
-   "themes": [
-    "self",
-    "improving"
+    "inu",
+    "grok"
    ]
   },
   {
@@ -1276,18 +1642,18 @@
    "url": "https://dexscreener.com/solana/gbzmmsy4bx6mquhi8nz943lfh8sak8we5jv2dbunh6qx",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000007063,
-   "mcap": 7064,
-   "liq": 4570,
-   "age_h": 2.5,
-   "chg_m5": 12.5,
-   "chg_h1": -75.03,
-   "chg_h24": -71.59,
-   "vol_h1": 14489,
-   "buys_h1": 399,
-   "sells_h1": 372,
-   "buys_m5": 12,
-   "sells_m5": 1,
+   "price": 0.000005624,
+   "mcap": 5625,
+   "liq": 3962,
+   "age_h": 2.7,
+   "chg_m5": -15.92,
+   "chg_h1": -57.91,
+   "chg_h24": -77.38,
+   "vol_h1": 6615,
+   "buys_h1": 200,
+   "sells_h1": 208,
+   "buys_m5": 14,
+   "sells_m5": 6,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1295,9 +1661,9 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $7,064 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 72% in 24h",
-    "liquidity $4,570 is too thin to exit"
+    "market cap $5,625 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 77% in 24h",
+    "liquidity $3,962 is too thin to exit"
    ],
    "links": [],
    "boost": 0,
@@ -1315,18 +1681,18 @@
    "url": "https://dexscreener.com/solana/6lyguqnbxsbqkgpm1jcjixianwuplcbirjmew14v788n",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000003581,
-   "mcap": 3575,
-   "liq": 2988,
-   "age_h": 12.4,
-   "chg_m5": -4.91,
-   "chg_h1": 61.04,
-   "chg_h24": -85.54,
-   "vol_h1": 6268,
-   "buys_h1": 177,
-   "sells_h1": 133,
-   "buys_m5": 3,
-   "sells_m5": 4,
+   "price": 0.000003538,
+   "mcap": 3532,
+   "liq": 2962,
+   "age_h": 12.6,
+   "chg_m5": -0.09,
+   "chg_h1": 20.56,
+   "chg_h24": -85.71,
+   "vol_h1": 5942,
+   "buys_h1": 166,
+   "sells_h1": 134,
+   "buys_m5": 0,
+   "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1334,9 +1700,9 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $3,575 is below $15,000: too early to tell a launch from a dud",
+    "market cap $3,532 is below $15,000: too early to tell a launch from a dud",
     "already dumped: down 86% in 24h",
-    "liquidity $2,988 is too thin to exit"
+    "liquidity $2,962 is too thin to exit"
    ],
    "links": [
     {
@@ -1363,20 +1729,20 @@
    "url": "https://dexscreener.com/solana/gdyj7l6dy6pgefuer8pvn9mumogmnhhjqzkdbxdd2i3n",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00005014,
-   "mcap": 49689,
-   "liq": 15411,
-   "age_h": 14.9,
-   "chg_m5": -4,
-   "chg_h1": 0.74,
-   "chg_h24": 103,
-   "vol_h1": 5325,
-   "buys_h1": 180,
-   "sells_h1": 175,
-   "buys_m5": 3,
-   "sells_m5": 5,
-   "holders": 10974,
-   "top10_pct": 23.9,
+   "price": 0.00006546,
+   "mcap": 64865,
+   "liq": 17762,
+   "age_h": 15.2,
+   "chg_m5": 7.57,
+   "chg_h1": 37.26,
+   "chg_h24": 165,
+   "vol_h1": 5860,
+   "buys_h1": 186,
+   "sells_h1": 205,
+   "buys_m5": 18,
+   "sells_m5": 14,
+   "holders": 10996,
+   "top10_pct": 25.2,
    "score": 0,
    "verdict": "SKIP",
    "reasons": [],
@@ -1403,112 +1769,24 @@
    "themes": []
   },
   {
-   "address": "Bca2EjsApZC2i2aNcGEfHNsLCNcUF7LyhyhMrUCnpump",
-   "symbol": "goated",
-   "name": "goated",
-   "url": "https://dexscreener.com/solana/5qrdtqdryzumfbmyshdhhzw6kisvrfshx7zvgc2o4sb7",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000003594,
-   "mcap": 3588,
-   "liq": 2852,
-   "age_h": 20.8,
-   "chg_m5": -3.42,
-   "chg_h1": 74.55,
-   "chg_h24": -85.49,
-   "vol_h1": 4548,
-   "buys_h1": 86,
-   "sells_h1": 66,
-   "buys_m5": 1,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $3,588 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 85% in 24h",
-    "liquidity $2,852 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/Goated2027"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798697401365,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
-   "symbol": "KEN",
-   "name": "Kencoin",
-   "url": "https://dexscreener.com/solana/7kzmssgh1mk6uh8fkw6bc5kdaswegr1gnv8ekz9rytvd",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000002124,
-   "mcap": 2124,
-   "liq": 1986,
-   "age_h": 1.5,
-   "chg_m5": -0.03,
-   "chg_h1": -43.92,
-   "chg_h24": -91.16,
-   "vol_h1": 3731,
-   "buys_h1": 73,
-   "sells_h1": 114,
-   "buys_m5": 0,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $2,124 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 91% in 24h",
-    "liquidity $1,986 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "instagram",
-     "url": "https://www.instagram.com/p/Dhoo_SdoyRX/"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798768974458,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "3LxzbCZAPPri1VHf1XoMVQY5GRVNxaWyWqcYXrsupump",
    "symbol": "NOVA",
    "name": "NOVA",
    "url": "https://dexscreener.com/solana/9hqnhnrexdhbz1ejw8kd6mbjgcckq5bfyddhct7jcc9v",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000007397,
-   "mcap": 7001,
-   "liq": 4545,
-   "age_h": 41.8,
-   "chg_m5": -7.88,
-   "chg_h1": 50.55,
-   "chg_h24": -36.23,
-   "vol_h1": 3231,
-   "buys_h1": 79,
-   "sells_h1": 46,
-   "buys_m5": 15,
-   "sells_m5": 6,
+   "price": 0.00000643,
+   "mcap": 6086,
+   "liq": 4164,
+   "age_h": 42.1,
+   "chg_m5": -7.23,
+   "chg_h1": 25.25,
+   "chg_h24": -44.57,
+   "vol_h1": 3464,
+   "buys_h1": 84,
+   "sells_h1": 56,
+   "buys_m5": 4,
+   "sells_m5": 4,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1516,8 +1794,8 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $7,001 is below $15,000: too early to tell a launch from a dud",
-    "liquidity $4,545 is too thin to exit"
+    "market cap $6,086 is below $15,000: too early to tell a launch from a dud",
+    "liquidity $4,164 is too thin to exit"
    ],
    "links": [
     {
@@ -1538,24 +1816,154 @@
    "themes": []
   },
   {
+   "address": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump",
+   "symbol": "$NOBODY",
+   "name": "NOBODY",
+   "url": "https://dexscreener.com/solana/7jmkujilu6zna41hwbg5bnjgvzl7hbal1keud21eanab",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000004973,
+   "mcap": 4974,
+   "liq": null,
+   "age_h": 2.3,
+   "chg_m5": 23.51,
+   "chg_h1": 110,
+   "chg_h24": 170,
+   "vol_h1": 3328,
+   "buys_h1": 84,
+   "sells_h1": 39,
+   "buys_m5": 23,
+   "sells_m5": 10,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $4,974 is below $15,000: too early to tell a launch from a dud"
+   ],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/nobodygptt?s=11"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "new profile",
+    "paid boost"
+   ],
+   "first_seen": 1798767255305,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR",
+   "symbol": "CONFETTI",
+   "name": "Confetti",
+   "url": "https://dexscreener.com/solana/89fu9mjs3eqo5yxcdaxkpphjv8r3vfaw77zasm9kvwn6",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.00000442,
+   "mcap": 4421,
+   "liq": null,
+   "age_h": 10.2,
+   "chg_m5": 0,
+   "chg_h1": 18.11,
+   "chg_h24": 150,
+   "vol_h1": 2685,
+   "buys_h1": 48,
+   "sells_h1": 40,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $4,421 is below $15,000: too early to tell a launch from a dud"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://officenoun.xyz/confetti"
+    },
+    {
+     "type": "website",
+     "url": "https://officenoun.xyz/bag/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/officenoun"
+    }
+   ],
+   "boost": 40,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798745722133,
+   "buzz": null,
+   "themes": [
+    "hold"
+   ]
+  },
+  {
+   "address": "SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU",
+   "symbol": "PONSCAT",
+   "name": "PONSCAT",
+   "url": "https://dexscreener.com/solana/2oy6vn8qacjwkbqaudpcwkccvndre1r6icrgvcdeegtd",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00002267,
+   "mcap": 22670,
+   "liq": 9040,
+   "age_h": 36.2,
+   "chg_m5": 0,
+   "chg_h1": 47.28,
+   "chg_h24": -29.11,
+   "vol_h1": 2281,
+   "buys_h1": 35,
+   "sells_h1": 20,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 55 trades in the last hour: no real activity"
+   ],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798732757675,
+   "buzz": null,
+   "themes": []
+  },
+  {
    "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
    "symbol": "three",
    "name": "three.ws",
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.001085,
-   "mcap": 1082102,
-   "liq": 183874,
-   "age_h": 5924.1,
-   "chg_m5": -0.7,
-   "chg_h1": 2.84,
-   "chg_h24": -24.05,
-   "vol_h1": 3020,
-   "buys_h1": 1025,
-   "sells_h1": 369,
-   "buys_m5": 74,
-   "sells_m5": 22,
+   "price": 0.001068,
+   "mcap": 1065160,
+   "liq": 182384,
+   "age_h": 5924.3,
+   "chg_m5": -0.22,
+   "chg_h1": 1.93,
+   "chg_h24": -20.37,
+   "vol_h1": 2203,
+   "buys_h1": 1015,
+   "sells_h1": 375,
+   "buys_m5": 77,
+   "sells_m5": 29,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1584,74 +1992,24 @@
    "themes": []
   },
   {
-   "address": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-   "symbol": "ZMASK",
-   "name": "The Mask Of Z",
-   "url": "https://dexscreener.com/solana/5flphffhbntbwgzbhbfz2dbiwxvztatxnrsamhvcgksu",
+   "address": "Bca2EjsApZC2i2aNcGEfHNsLCNcUF7LyhyhMrUCnpump",
+   "symbol": "goated",
+   "name": "goated",
+   "url": "https://dexscreener.com/solana/5qrdtqdryzumfbmyshdhhzw6kisvrfshx7zvgc2o4sb7",
    "dex": "pumpswap",
-   "quote": "ZEC",
-   "price": 0.00004817,
-   "mcap": 46463,
-   "liq": 18758,
-   "age_h": 36.6,
-   "chg_m5": -9.64,
-   "chg_h1": -13.69,
-   "chg_h24": -6.92,
-   "vol_h1": 2921,
-   "buys_h1": 25,
-   "sells_h1": 11,
-   "buys_m5": 14,
-   "sells_m5": 4,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 36 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://maskofz.com/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/maskofzx?s=11"
-    },
-    {
-     "type": "telegram",
-     "url": "https://t.me/MaskOfZx"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798770693823,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump",
-   "symbol": "$NOBODY",
-   "name": "NOBODY",
-   "url": "https://dexscreener.com/solana/7jmkujilu6zna41hwbg5bnjgvzl7hbal1keud21eanab",
-   "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.00000384,
-   "mcap": 3841,
-   "liq": null,
-   "age_h": 2,
-   "chg_m5": -9.36,
-   "chg_h1": 81.97,
-   "chg_h24": 108,
-   "vol_h1": 2815,
-   "buys_h1": 58,
+   "price": 0.000003569,
+   "mcap": 3563,
+   "liq": 2836,
+   "age_h": 21,
+   "chg_m5": -1.25,
+   "chg_h1": 1.21,
+   "chg_h24": -85.6,
+   "vol_h1": 2055,
+   "buys_h1": 36,
    "sells_h1": 33,
-   "buys_m5": 7,
-   "sells_m5": 5,
+   "buys_m5": 0,
+   "sells_m5": 2,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1659,105 +2017,21 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $3,841 is below $15,000: too early to tell a launch from a dud"
+    "market cap $3,563 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 86% in 24h",
+    "liquidity $2,836 is too thin to exit"
    ],
    "links": [
     {
      "type": "twitter",
-     "url": "https://x.com/nobodygptt?s=11"
+     "url": "https://x.com/Goated2027"
     }
    ],
-   "boost": 10,
-   "sources": [
-    "new profile",
-    "paid boost"
-   ],
-   "first_seen": 1798767255305,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR",
-   "symbol": "CONFETTI",
-   "name": "Confetti",
-   "url": "https://dexscreener.com/solana/89fu9mjs3eqo5yxcdaxkpphjv8r3vfaw77zasm9kvwn6",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.000004384,
-   "mcap": 4384,
-   "liq": null,
-   "age_h": 9.9,
-   "chg_m5": -5.73,
-   "chg_h1": 17.36,
-   "chg_h24": 148,
-   "vol_h1": 2357,
-   "buys_h1": 45,
-   "sells_h1": 35,
-   "buys_m5": 0,
-   "sells_m5": 4,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $4,384 is below $15,000: too early to tell a launch from a dud"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://officenoun.xyz/confetti"
-    },
-    {
-     "type": "website",
-     "url": "https://officenoun.xyz/bag/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/officenoun"
-    }
-   ],
-   "boost": 40,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798745722133,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU",
-   "symbol": "PONSCAT",
-   "name": "PONSCAT",
-   "url": "https://dexscreener.com/solana/2oy6vn8qacjwkbqaudpcwkccvndre1r6icrgvcdeegtd",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00002267,
-   "mcap": 22670,
-   "liq": 9040,
-   "age_h": 35.9,
-   "chg_m5": 0,
-   "chg_h1": 44.14,
-   "chg_h24": -28.95,
-   "vol_h1": 2306,
-   "buys_h1": 35,
-   "sells_h1": 21,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 56 trades in the last hour: no real activity"
-   ],
-   "links": [],
    "boost": 0,
-   "sources": [],
-   "first_seen": 1798732757675,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798697401365,
    "buzz": null,
    "themes": []
   },
@@ -1768,18 +2042,18 @@
    "url": "https://dexscreener.com/solana/ezrualn147nvvddtvnl1fdavy3kzpx4ibl8erfqdwr6m",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000005952,
-   "mcap": 5945,
-   "liq": 4256,
-   "age_h": 21.2,
-   "chg_m5": 1.79,
-   "chg_h1": -31.86,
-   "chg_h24": -76.39,
-   "vol_h1": 2104,
-   "buys_h1": 36,
-   "sells_h1": 29,
+   "price": 0.000005798,
+   "mcap": 5790,
+   "liq": 4185,
+   "age_h": 21.5,
+   "chg_m5": 0,
+   "chg_h1": -31.38,
+   "chg_h24": -77,
+   "vol_h1": 2048,
+   "buys_h1": 29,
+   "sells_h1": 26,
    "buys_m5": 0,
-   "sells_m5": 4,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1787,9 +2061,10 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $5,945 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 76% in 24h",
-    "liquidity $4,256 is too thin to exit"
+    "market cap $5,790 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 77% in 24h",
+    "only 55 trades in the last hour: no real activity",
+    "liquidity $4,185 is too thin to exit"
    ],
    "links": [
     {
@@ -1810,23 +2085,23 @@
    "themes": []
   },
   {
-   "address": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
-   "symbol": "miu",
-   "name": "miu",
-   "url": "https://dexscreener.com/solana/f9hg6xm6na4shfpmri9pd3mtxcefkjqvc1dmwxufx79d",
+   "address": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
+   "symbol": "KEN",
+   "name": "Kencoin",
+   "url": "https://dexscreener.com/solana/7kzmssgh1mk6uh8fkw6bc5kdaswegr1gnv8ekz9rytvd",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.0000179,
-   "mcap": 17183,
-   "liq": 7710,
-   "age_h": 731.4,
-   "chg_m5": 3.37,
-   "chg_h1": 8.13,
-   "chg_h24": 26.54,
-   "vol_h1": 1940,
-   "buys_h1": 55,
-   "sells_h1": 42,
-   "buys_m5": 5,
+   "price": 0.000002114,
+   "mcap": 2115,
+   "liq": 1987,
+   "age_h": 1.8,
+   "chg_m5": -0.02,
+   "chg_h1": -24.5,
+   "chg_h24": -91.2,
+   "vol_h1": 1999,
+   "buys_h1": 34,
+   "sells_h1": 62,
+   "buys_m5": 1,
    "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
@@ -1835,46 +2110,43 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "30 days old: not early",
-    "liquidity $7,710 is too thin to exit"
+    "market cap $2,115 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 91% in 24h",
+    "liquidity $1,987 is too thin to exit"
    ],
    "links": [
     {
-     "type": "website",
-     "url": "https://miusolana.netlify.app/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/solanacat_miu?s=11"
+     "type": "instagram",
+     "url": "https://www.instagram.com/p/Dhoo_SdoyRX/"
     }
    ],
-   "boost": 10,
+   "boost": 0,
    "sources": [
-    "paid boost"
+    "new profile"
    ],
-   "first_seen": 1798730169349,
+   "first_seen": 1798768974458,
    "buzz": null,
    "themes": []
   },
   {
-   "address": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump",
-   "symbol": "NITE",
-   "name": "Pumpnite",
-   "url": "https://dexscreener.com/solana/ezdwbs95jttut8s2dyxzfuxq3m3qnvqv4jt5u58fzvft",
+   "address": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+   "symbol": "VIRUS",
+   "name": "VIRUS",
+   "url": "https://dexscreener.com/solana/gznggu2kavx38ke4nv22ykwkmjjsxwui8533n4quejtc",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000009237,
-   "mcap": 9223,
-   "liq": 5309,
-   "age_h": 4.3,
-   "chg_m5": -1.89,
-   "chg_h1": -24.19,
-   "chg_h24": -67.11,
-   "vol_h1": 1668,
-   "buys_h1": 58,
-   "sells_h1": 37,
-   "buys_m5": 0,
-   "sells_m5": 2,
+   "price": 0.00001433,
+   "mcap": 14313,
+   "liq": 7242,
+   "age_h": 20,
+   "chg_m5": 5.38,
+   "chg_h1": -3.42,
+   "chg_h24": -44.05,
+   "vol_h1": 1779,
+   "buys_h1": 84,
+   "sells_h1": 142,
+   "buys_m5": 10,
+   "sells_m5": 14,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1882,25 +2154,58 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $9,223 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 67% in 24h",
-    "liquidity $5,309 is too thin to exit"
+    "market cap $14,313 is below $15,000: too early to tell a launch from a dud",
+    "liquidity $7,242 is too thin to exit"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://pumpnite.lol"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/PumpniteSol"
+     "url": "https://sir.computer/#/pad/4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ"
     }
    ],
    "boost": 0,
    "sources": [
-    "community takeover"
+    "new profile"
    ],
-   "first_seen": 1798758624155,
+   "first_seen": 1798708670216,
+   "buzz": null,
+   "themes": [
+    "self",
+    "improving"
+   ]
+  },
+  {
+   "address": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
+   "symbol": "ZEC",
+   "name": "Zesty Estrogenic Chud",
+   "url": "https://dexscreener.com/solana/2waagw3wrk1rpqhu2rc3rqnmaempjzu7gsgzlivtemk6",
+   "dex": "raydium",
+   "quote": "ZEC",
+   "price": 0.00004305,
+   "mcap": 43057,
+   "liq": 15802,
+   "age_h": 59.4,
+   "chg_m5": -0.11,
+   "chg_h1": 10.52,
+   "chg_h24": -52.37,
+   "vol_h1": 1681,
+   "buys_h1": 31,
+   "sells_h1": 16,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 47 trades in the last hour: no real activity"
+   ],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798734491211,
    "buzz": null,
    "themes": []
   },
@@ -1912,17 +2217,17 @@
    "dex": "pumpfun",
    "quote": "SOL",
    "price": 0.00001803,
-   "mcap": 18038,
+   "mcap": 18039,
    "liq": null,
-   "age_h": 10.3,
-   "chg_m5": 0.77,
-   "chg_h1": 6.63,
+   "age_h": 10.5,
+   "chg_m5": 1.57,
+   "chg_h1": 7.93,
    "chg_h24": 859,
-   "vol_h1": 1634,
-   "buys_h1": 33,
+   "vol_h1": 1541,
+   "buys_h1": 31,
    "sells_h1": 16,
-   "buys_m5": 4,
-   "sells_m5": 0,
+   "buys_m5": 2,
+   "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -1930,7 +2235,7 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "only 49 trades in the last hour: no real activity"
+    "only 47 trades in the last hour: no real activity"
    ],
    "links": [
     {
@@ -1951,69 +2256,23 @@
    "themes": []
   },
   {
-   "address": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS",
-   "symbol": "SI",
-   "name": "Swiss Inu",
-   "url": "https://dexscreener.com/solana/82lydkp3n4yy4kyxdagzn9fhoyaoecwlnxtmb5j9bucb",
-   "dex": "raydium",
-   "quote": "VCHF",
-   "price": 0.000007968,
-   "mcap": 7969,
-   "liq": 6018,
-   "age_h": 5.7,
-   "chg_m5": 5.63,
-   "chg_h1": -7.84,
-   "chg_h24": -68.3,
-   "vol_h1": 1371,
-   "buys_h1": 34,
-   "sells_h1": 27,
-   "buys_m5": 4,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $7,969 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 68% in 24h",
-    "liquidity $6,018 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://swiss-inu.pages.dev/"
-    }
-   ],
-   "boost": 30,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798756042714,
-   "buzz": null,
-   "themes": [
-    "inu"
-   ]
-  },
-  {
-   "address": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
-   "symbol": "YUTO",
-   "name": "YUTOCOIN",
-   "url": "https://dexscreener.com/solana/5jg3yg3c2jk6surp14zti4qnbauphvpcqjmtok5yeu5w",
+   "address": "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump",
+   "symbol": "VIRUS",
+   "name": "Self-aware Virus",
+   "url": "https://dexscreener.com/solana/hjn5morvqfqsxrkqzpavuwsmztuctf8zmpc9t3mmuxsg",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00002634,
-   "mcap": 26315,
-   "liq": 11000,
-   "age_h": 24.3,
-   "chg_m5": -4.1,
-   "chg_h1": 3.44,
-   "chg_h24": -65.39,
-   "vol_h1": 1264,
-   "buys_h1": 45,
-   "sells_h1": 55,
-   "buys_m5": 1,
+   "price": 0.00001651,
+   "mcap": 16483,
+   "liq": 7434,
+   "age_h": 19.9,
+   "chg_m5": -1.37,
+   "chg_h1": -9.25,
+   "chg_h24": -51.11,
+   "vol_h1": 1430,
+   "buys_h1": 58,
+   "sells_h1": 62,
+   "buys_m5": 3,
    "sells_m5": 5,
    "holders": null,
    "top10_pct": null,
@@ -2022,203 +2281,27 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "already dumped: down 65% in 24h"
+    "liquidity $7,434 is too thin to exit"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://moff-moff.jp/en/cat-cafe/news/20261114"
+     "url": "https://sir.computer/#/pad/GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/AxTrades32/status/2138465935824425188?2N=OW0XARvud0WkBzLNXZs&s=20"
+     "url": "https://x.com/corpdevv/status/2138538960406098152"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798689641410,
+   "first_seen": 1798703422124,
    "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH",
-   "symbol": "LUDLOW",
-   "name": "Ludlow Institute",
-   "url": "https://dexscreener.com/solana/aohqaejyj3x1zw5vrsacykzyk98pv9pnv69kd9m3oyzo",
-   "dex": "pumpfun",
-   "quote": "WBTC",
-   "price": 0.000004331,
-   "mcap": 4331,
-   "liq": null,
-   "age_h": 2,
-   "chg_m5": -3.57,
-   "chg_h1": -7.88,
-   "chg_h24": 1.93,
-   "vol_h1": 1245,
-   "buys_h1": 17,
-   "sells_h1": 33,
-   "buys_m5": 0,
-   "sells_m5": 2,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $4,331 is below $15,000: too early to tell a launch from a dud",
-    "only 50 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://etchy.fun/rune/4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/naomibrockwell/status/2138805823723979014"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798767255305,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn",
-   "symbol": "CL",
-   "name": "Claude Land",
-   "url": "https://dexscreener.com/solana/a3yaqdwjctxsnqbshpaz5h3sn4h5b1jxxx6ibyn5mdou",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000005452,
-   "mcap": 5446,
-   "liq": 3764,
-   "age_h": 20.4,
-   "chg_m5": 9.38,
-   "chg_h1": 41.49,
-   "chg_h24": -78.13,
-   "vol_h1": 1167,
-   "buys_h1": 23,
-   "sells_h1": 14,
-   "buys_m5": 7,
-   "sells_m5": 2,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $5,446 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 78% in 24h",
-    "only 37 trades in the last hour: no real activity",
-    "liquidity $3,764 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://claudeland.keltan.net/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/MarioPrezldente/status/2138525739523990000"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798699981577,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
-   "symbol": "WORTHLESS",
-   "name": "Worthless Coin",
-   "url": "https://dexscreener.com/solana/eqeusehwzr1htl3qx1kxk6zy9de7umz7u5canqmxwkgd",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00002905,
-   "mcap": 27270,
-   "liq": 10608,
-   "age_h": 42.4,
-   "chg_m5": 1.25,
-   "chg_h1": 1.04,
-   "chg_h24": -35.19,
-   "vol_h1": 1149,
-   "buys_h1": 20,
-   "sells_h1": 24,
-   "buys_m5": 2,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 44 trades in the last hour: no real activity"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798708670216,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "HcjgcsgaYxHLavfVQXfnTgwdnPBErJs2Xu9rVsfbpump",
-   "symbol": "Proton",
-   "name": "Pope Leo XIV Horse",
-   "url": "https://dexscreener.com/solana/7vzgskpazla7vkgrrvh7amvttdrxjwyvpqdqsdsbb35r",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00001678,
-   "mcap": 15923,
-   "liq": 7566,
-   "age_h": 49.8,
-   "chg_m5": 0,
-   "chg_h1": 12.47,
-   "chg_h24": 75.78,
-   "vol_h1": 1147,
-   "buys_h1": 14,
-   "sells_h1": 21,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 35 trades in the last hour: no real activity",
-    "liquidity $7,566 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://www.vaticannews.va/en/pope/news/2025-10/pope-leo-xiv-receives-arabian-horse-polish-donor.html"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/VaticanNews/status/1978426430078771209?Dk=as8gDvh01z3IvI6gSP8&s=19"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798718114924,
-   "buzz": null,
-   "themes": []
+   "themes": [
+    "self"
+   ]
   },
   {
    "address": "3QtZ2XQudjTKmiGhPrR73cW9E6sBB6SYNuMMVscLUMDk",
@@ -2227,18 +2310,18 @@
    "url": "https://dexscreener.com/solana/af7uge6pukdzjffnmv1s8vrmcxksrorgjthkg8zkgkek",
    "dex": "raydium",
    "quote": "TSLAx",
-   "price": 0.000008845,
-   "mcap": 8845,
-   "liq": 6282,
-   "age_h": 7.3,
-   "chg_m5": 5.09,
-   "chg_h1": 16.1,
-   "chg_h24": -64,
-   "vol_h1": 1136,
-   "buys_h1": 26,
-   "sells_h1": 42,
-   "buys_m5": 3,
-   "sells_m5": 0,
+   "price": 0.000009182,
+   "mcap": 9183,
+   "liq": 6402,
+   "age_h": 7.6,
+   "chg_m5": -8.47,
+   "chg_h1": 9.63,
+   "chg_h24": -62.62,
+   "vol_h1": 1388,
+   "buys_h1": 27,
+   "sells_h1": 41,
+   "buys_m5": 0,
+   "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -2246,9 +2329,9 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $8,845 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 64% in 24h",
-    "liquidity $6,282 is too thin to exit"
+    "market cap $9,183 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 63% in 24h",
+    "liquidity $6,402 is too thin to exit"
    ],
    "links": [
     {
@@ -2269,23 +2352,23 @@
    "themes": []
   },
   {
-   "address": "35SDi62EWGhVWThbRa4i93PkQuXc3FAWasZFuzA7pump",
-   "symbol": "Claudius",
-   "name": "Claudius Maximus",
-   "url": "https://dexscreener.com/solana/geo68iteqz93d82zgxedclrromnv7m3qkapffrqwwbs9",
+   "address": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
+   "symbol": "miu",
+   "name": "miu",
+   "url": "https://dexscreener.com/solana/f9hg6xm6na4shfpmri9pd3mtxcefkjqvc1dmwxufx79d",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00001223,
-   "mcap": 11794,
-   "liq": 6407,
-   "age_h": 45.6,
-   "chg_m5": 0.31,
-   "chg_h1": -0.67,
-   "chg_h24": -26.4,
-   "vol_h1": 1098,
-   "buys_h1": 40,
-   "sells_h1": 44,
-   "buys_m5": 1,
+   "price": 0.00001717,
+   "mcap": 16484,
+   "liq": 7526,
+   "age_h": 731.7,
+   "chg_m5": -1.26,
+   "chg_h1": -15.22,
+   "chg_h24": 22.3,
+   "vol_h1": 1282,
+   "buys_h1": 34,
+   "sells_h1": 34,
+   "buys_m5": 0,
    "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
@@ -2294,8 +2377,485 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $11,794 is below $15,000: too early to tell a launch from a dud",
-    "liquidity $6,407 is too thin to exit"
+    "30 days old: not early",
+    "liquidity $7,526 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://miusolana.netlify.app/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/solanacat_miu?s=11"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798730169349,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn",
+   "symbol": "CL",
+   "name": "Claude Land",
+   "url": "https://dexscreener.com/solana/a3yaqdwjctxsnqbshpaz5h3sn4h5b1jxxx6ibyn5mdou",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000005,
+   "mcap": 4994,
+   "liq": 3557,
+   "age_h": 20.6,
+   "chg_m5": 0,
+   "chg_h1": 29.76,
+   "chg_h24": -79.94,
+   "vol_h1": 1253,
+   "buys_h1": 23,
+   "sells_h1": 18,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $4,994 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 80% in 24h",
+    "only 41 trades in the last hour: no real activity",
+    "liquidity $3,557 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://claudeland.keltan.net/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/MarioPrezldente/status/2138525739523990000"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798699981577,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH",
+   "symbol": "LUDLOW",
+   "name": "Ludlow Institute",
+   "url": "https://dexscreener.com/solana/aohqaejyj3x1zw5vrsacykzyk98pv9pnv69kd9m3oyzo",
+   "dex": "pumpfun",
+   "quote": "WBTC",
+   "price": 0.000004115,
+   "mcap": 4115,
+   "liq": null,
+   "age_h": 2.2,
+   "chg_m5": -3.04,
+   "chg_h1": -8.44,
+   "chg_h24": -3.16,
+   "vol_h1": 1230,
+   "buys_h1": 16,
+   "sells_h1": 26,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $4,115 is below $15,000: too early to tell a launch from a dud",
+    "only 42 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://etchy.fun/rune/4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/naomibrockwell/status/2138805823723979014"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798767255305,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
+   "symbol": "YUTO",
+   "name": "YUTOCOIN",
+   "url": "https://dexscreener.com/solana/5jg3yg3c2jk6surp14zti4qnbauphvpcqjmtok5yeu5w",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00002665,
+   "mcap": 26626,
+   "liq": 11069,
+   "age_h": 24.5,
+   "chg_m5": 2.71,
+   "chg_h1": 0.53,
+   "chg_h24": -62.63,
+   "vol_h1": 1124,
+   "buys_h1": 30,
+   "sells_h1": 47,
+   "buys_m5": 1,
+   "sells_m5": 2,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "already dumped: down 63% in 24h"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://moff-moff.jp/en/cat-cafe/news/20261114"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/AxTrades32/status/2138465935824425188?2N=OW0XARvud0WkBzLNXZs&s=20"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798689641410,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump",
+   "symbol": "NITE",
+   "name": "Pumpnite",
+   "url": "https://dexscreener.com/solana/ezdwbs95jttut8s2dyxzfuxq3m3qnvqv4jt5u58fzvft",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000008599,
+   "mcap": 8586,
+   "liq": 5084,
+   "age_h": 4.6,
+   "chg_m5": -9.64,
+   "chg_h1": -12.97,
+   "chg_h24": -69.38,
+   "vol_h1": 1101,
+   "buys_h1": 39,
+   "sells_h1": 30,
+   "buys_m5": 3,
+   "sells_m5": 4,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $8,586 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 69% in 24h",
+    "liquidity $5,084 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://pumpnite.lol"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/PumpniteSol"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "community takeover"
+   ],
+   "first_seen": 1798758624155,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump",
+   "symbol": "FINAL",
+   "name": "The Final Coin",
+   "url": "https://dexscreener.com/solana/aywxnqskamqy4gm2mbsk7emhcetclof8ryymr64fkdzd",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00000329,
+   "mcap": 3291,
+   "liq": 2679,
+   "age_h": 3.3,
+   "chg_m5": 0,
+   "chg_h1": 2.57,
+   "chg_h24": -87.4,
+   "vol_h1": 1067,
+   "buys_h1": 52,
+   "sells_h1": 27,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $3,291 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 87% in 24h",
+    "liquidity $2,679 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/Z2izy/status/2138787765013934296"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798762926570,
+   "buzz": null,
+   "themes": [
+    "pumpfun"
+   ]
+  },
+  {
+   "address": "HcjgcsgaYxHLavfVQXfnTgwdnPBErJs2Xu9rVsfbpump",
+   "symbol": "Proton",
+   "name": "Pope Leo XIV Horse",
+   "url": "https://dexscreener.com/solana/7vzgskpazla7vkgrrvh7amvttdrxjwyvpqdqsdsbb35r",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00001665,
+   "mcap": 15804,
+   "liq": 7525,
+   "age_h": 50,
+   "chg_m5": -0.75,
+   "chg_h1": 17.99,
+   "chg_h24": 77.51,
+   "vol_h1": 981,
+   "buys_h1": 14,
+   "sells_h1": 19,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 33 trades in the last hour: no real activity",
+    "liquidity $7,525 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://www.vaticannews.va/en/pope/news/2025-10/pope-leo-xiv-receives-arabian-horse-polish-donor.html"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/VaticanNews/status/1978426430078771209?Dk=as8gDvh01z3IvI6gSP8&s=19"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798718114924,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump",
+   "symbol": "bSOL",
+   "name": "blood-solana",
+   "url": "https://dexscreener.com/solana/141eddu2d13ttewhbtf5wxnmn4bhmstycfq5kbci659d",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.0000201,
+   "mcap": 19287,
+   "liq": 8270,
+   "age_h": 41.9,
+   "chg_m5": -1.22,
+   "chg_h1": 9.7,
+   "chg_h24": 16.62,
+   "vol_h1": 958,
+   "buys_h1": 13,
+   "sells_h1": 30,
+   "buys_m5": 0,
+   "sells_m5": 3,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 43 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://github.com/emberet/blood-solana"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/blood_solana?s=11"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/i/communities/2022402718933959136"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "community takeover"
+   ],
+   "first_seen": 1798711247168,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS",
+   "symbol": "SI",
+   "name": "Swiss Inu",
+   "url": "https://dexscreener.com/solana/82lydkp3n4yy4kyxdagzn9fhoyaoecwlnxtmb5j9bucb",
+   "dex": "raydium",
+   "quote": "VCHF",
+   "price": 0.000007888,
+   "mcap": 7888,
+   "liq": 5988,
+   "age_h": 5.9,
+   "chg_m5": -0.77,
+   "chg_h1": -21.95,
+   "chg_h24": -68.62,
+   "vol_h1": 947,
+   "buys_h1": 27,
+   "sells_h1": 24,
+   "buys_m5": 0,
+   "sells_m5": 2,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $7,888 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 69% in 24h",
+    "only 51 trades in the last hour: no real activity",
+    "liquidity $5,988 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://swiss-inu.pages.dev/"
+    }
+   ],
+   "boost": 30,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798756042714,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "5dCE5vPcKbo7w8gaWL3W3szd3fkrQvxeV5rqkhnNpump",
+   "symbol": "Firegoat",
+   "name": "Year of the fire goat ",
+   "url": "https://dexscreener.com/solana/9uqmzjtba3g2ybss48trgzgqi5whepdyrddew6r5egni",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000007723,
+   "mcap": 7723,
+   "liq": null,
+   "age_h": 3594.3,
+   "chg_m5": -2.99,
+   "chg_h1": 45.41,
+   "chg_h24": 312,
+   "vol_h1": 898,
+   "buys_h1": 26,
+   "sells_h1": 8,
+   "buys_m5": 3,
+   "sells_m5": 2,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $7,723 is below $15,000: too early to tell a launch from a dud",
+    "only 34 trades in the last hour: no real activity",
+    "150 days old: not early"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/FireGoat_Sol"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/firegoatog"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798728445987,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "35SDi62EWGhVWThbRa4i93PkQuXc3FAWasZFuzA7pump",
+   "symbol": "Claudius",
+   "name": "Claudius Maximus",
+   "url": "https://dexscreener.com/solana/geo68iteqz93d82zgxedclrromnv7m3qkapffrqwwbs9",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00001303,
+   "mcap": 12566,
+   "liq": 6644,
+   "age_h": 45.9,
+   "chg_m5": 6.86,
+   "chg_h1": -2.58,
+   "chg_h24": -25.07,
+   "vol_h1": 807,
+   "buys_h1": 36,
+   "sells_h1": 33,
+   "buys_m5": 11,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $12,566 is below $15,000: too early to tell a launch from a dud",
+    "liquidity $6,644 is too thin to exit"
    ],
    "links": [
     {
@@ -2316,208 +2876,24 @@
    "themes": []
   },
   {
-   "address": "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump",
-   "symbol": "FINAL",
-   "name": "The Final Coin",
-   "url": "https://dexscreener.com/solana/aywxnqskamqy4gm2mbsk7emhcetclof8ryymr64fkdzd",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000003385,
-   "mcap": 3385,
-   "liq": 2733,
-   "age_h": 3.1,
-   "chg_m5": 0,
-   "chg_h1": 3.04,
-   "chg_h24": -87.04,
-   "vol_h1": 1061,
-   "buys_h1": 52,
-   "sells_h1": 28,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $3,385 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 87% in 24h",
-    "liquidity $2,733 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/Z2izy/status/2138787765013934296"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798762926570,
-   "buzz": null,
-   "themes": [
-    "pumpfun"
-   ]
-  },
-  {
-   "address": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
-   "symbol": "VIRUS",
-   "name": "VIRUS",
-   "url": "https://dexscreener.com/solana/gznggu2kavx38ke4nv22ykwkmjjsxwui8533n4quejtc",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00001591,
-   "mcap": 15892,
-   "liq": 7689,
-   "age_h": 19.8,
-   "chg_m5": -0.56,
-   "chg_h1": 4.17,
-   "chg_h24": -37.88,
-   "vol_h1": 1003,
-   "buys_h1": 49,
-   "sells_h1": 121,
-   "buys_m5": 3,
-   "sells_m5": 10,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "liquidity $7,689 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://sir.computer/#/pad/4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798708670216,
-   "buzz": null,
-   "themes": [
-    "self",
-    "improving"
-   ]
-  },
-  {
-   "address": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK",
-   "symbol": "VOXOL",
-   "name": "Voxol",
-   "url": "https://dexscreener.com/solana/exzlzbac8j2etxttungwkzx6jnzosoufuwodpjlkl8mb",
-   "dex": "meteora",
-   "quote": "SOL",
-   "price": 0.00008978,
-   "mcap": 89780,
-   "liq": 32106,
-   "age_h": 32.3,
-   "chg_m5": 0,
-   "chg_h1": 1.48,
-   "chg_h24": 61.66,
-   "vol_h1": 901,
-   "buys_h1": 10,
-   "sells_h1": 8,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 18 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://playvoxol.com/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/playvoxol"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798724154247,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "GTegRokBqPR9xfxi3ibPUbEn2YLF4ezL6dN1NkSnpump",
-   "symbol": "Depth",
-   "name": "Depth",
-   "url": "https://dexscreener.com/solana/epzxvfaykdjanzhfsmwaft3rp6wr2aq3nmyo82ua92ye",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.000002057,
-   "mcap": 2058,
-   "liq": null,
-   "age_h": 3.1,
-   "chg_m5": -0.47,
-   "chg_h1": -16.77,
-   "chg_h24": -14.64,
-   "vol_h1": 845,
-   "buys_h1": 12,
-   "sells_h1": 36,
-   "buys_m5": 0,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $2,058 is below $15,000: too early to tell a launch from a dud",
-    "only 48 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://depthsol.fun/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/DepthonSol"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798762926570,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
    "symbol": "ZOGE",
    "name": "ZOGE",
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
    "dex": "raydium",
    "quote": "ZEC",
-   "price": 0.001938,
-   "mcap": 1938457,
-   "liq": 109053,
-   "age_h": 580.7,
-   "chg_m5": 0.17,
-   "chg_h1": 2.89,
-   "chg_h24": -5.86,
-   "vol_h1": 780,
-   "buys_h1": 956,
-   "sells_h1": 241,
-   "buys_m5": 73,
-   "sells_m5": 18,
+   "price": 0.001936,
+   "mcap": 1935866,
+   "liq": 109009,
+   "age_h": 581,
+   "chg_m5": 0.14,
+   "chg_h1": 3.1,
+   "chg_h24": -9.54,
+   "vol_h1": 799,
+   "buys_h1": 958,
+   "sells_h1": 246,
+   "buys_m5": 74,
+   "sells_m5": 19,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -2543,290 +2919,9 @@
    ],
    "first_seen": 1798755183100,
    "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
-   "symbol": "NEO",
-   "name": "Neo Bank",
-   "url": "https://dexscreener.com/solana/gg55snrfrmtsuyfbmashqwjkb33zqejegqkfpfn99vuj",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000007612,
-   "mcap": 7613,
-   "liq": 4804,
-   "age_h": 35.4,
-   "chg_m5": -1.34,
-   "chg_h1": -10.71,
-   "chg_h24": -86.23,
-   "vol_h1": 761,
-   "buys_h1": 19,
-   "sells_h1": 15,
-   "buys_m5": 0,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $7,613 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 86% in 24h",
-    "only 34 trades in the last hour: no real activity",
-    "liquidity $4,804 is too thin to exit"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798734491211,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
-   "symbol": "2027",
-   "name": "Year of the Goat",
-   "url": "https://dexscreener.com/solana/7nrgxknqcgdyptuke1kspsf1jx8rz61y9vjxngfaoqty",
-   "dex": "pumpswap",
-   "quote": "SOLC",
-   "price": 0.00008142,
-   "mcap": 81267,
-   "liq": 21227,
-   "age_h": 11.2,
-   "chg_m5": 0.33,
-   "chg_h1": -18.26,
-   "chg_h24": 214,
-   "vol_h1": 747,
-   "buys_h1": 16,
-   "sells_h1": 22,
-   "buys_m5": 1,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 38 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/YokaiCapital/status/2138664413544738992"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798737083483,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
-   "symbol": "PLUTO",
-   "name": "Pluto ",
-   "url": "https://dexscreener.com/solana/cj3gbvaenrwjjmzrrywvdbd24pexh3fdyqnnm3fec5sq",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00003503,
-   "mcap": 34780,
-   "liq": 13089,
-   "age_h": 9611.6,
-   "chg_m5": 0,
-   "chg_h1": 3.17,
-   "chg_h24": 24.95,
-   "vol_h1": 745,
-   "buys_h1": 22,
-   "sells_h1": 26,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 48 trades in the last hour: no real activity",
-    "400 days old: not early"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://plutoonsolana.xyz/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/plutodogsolana"
-    },
-    {
-     "type": "telegram",
-     "url": "https://t.me/PlutoSolanaPortal"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798692239757,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "CsLFGUcFTu7Ck59U34jbkVWNSjqy3bihSPUEbEYQpump",
-   "symbol": "NKP",
-   "name": "North Korean Potter",
-   "url": "https://dexscreener.com/solana/d8d2gtrwq5qtas3cekgavbjzs9r5te21vysmjxnw45yz",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.00001394,
-   "mcap": 13946,
-   "liq": null,
-   "age_h": 98,
-   "chg_m5": -2.06,
-   "chg_h1": -8.05,
-   "chg_h24": 276,
-   "vol_h1": 657,
-   "buys_h1": 17,
-   "sells_h1": 19,
-   "buys_m5": 0,
-   "sells_m5": 2,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $13,946 is below $15,000: too early to tell a launch from a dud",
-    "only 36 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://www.northkoreanpotter.com/"
-    },
-    {
-     "type": "THEDEPOT.MEME",
-     "url": "https://thedepot.meme/d/north-korean-potter"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/NKPONPF"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798688766798,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-   "symbol": "Cheese",
-   "name": "치즈호랑이",
-   "url": "https://dexscreener.com/solana/9zqxp6khtp1382ccowmrrup1fiuuen5qqp6sxw51zq5a",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.0000807,
-   "mcap": 76608,
-   "liq": 22857,
-   "age_h": 273.1,
-   "chg_m5": 0,
-   "chg_h1": -0.41,
-   "chg_h24": -6.03,
-   "vol_h1": 634,
-   "buys_h1": 31,
-   "sells_h1": 27,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 58 trades in the last hour: no real activity",
-    "11 days old: not early"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://cheeseonpump.fun/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/cheeseonpump"
-    },
-    {
-     "type": "instagram",
-     "url": "https://www.instagram.com/p/DhH-f7EEybk/?img_index=1"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798721548638,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "4Y86oodM3ef3fL4mrwWVxkgtdzSQS6K2sbD7Dde8pump",
-   "symbol": "ZOLTOAD",
-   "name": "Zoltoad AI",
-   "url": "https://dexscreener.com/solana/bw1cyzbmn4yzncyyvy7qdt31oclyuc6quffu3ifq5wpv",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00004142,
-   "mcap": 41379,
-   "liq": 12307,
-   "age_h": 11.3,
-   "chg_m5": -30.91,
-   "chg_h1": 14.58,
-   "chg_h24": 65.53,
-   "vol_h1": 627,
-   "buys_h1": 19,
-   "sells_h1": 17,
-   "buys_m5": 3,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 36 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://zoltoad.com/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/Zoltoad"
-    },
-    {
-     "type": "telegram",
-     "url": "https://t.me/TeamZoltoad"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798731894500,
-   "buzz": null,
-   "themes": []
+   "themes": [
+    "hold"
+   ]
   },
   {
    "address": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
@@ -2835,18 +2930,18 @@
    "url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00003096,
-   "mcap": 29438,
-   "liq": 13213,
-   "age_h": 71.2,
-   "chg_m5": -0.13,
-   "chg_h1": -2.69,
-   "chg_h24": -27.97,
-   "vol_h1": 625,
-   "buys_h1": 14,
-   "sells_h1": 15,
-   "buys_m5": 1,
-   "sells_m5": 1,
+   "price": 0.00003217,
+   "mcap": 30581,
+   "liq": 13479,
+   "age_h": 71.4,
+   "chg_m5": 1.38,
+   "chg_h1": 3.56,
+   "chg_h24": -23.31,
+   "vol_h1": 767,
+   "buys_h1": 13,
+   "sells_h1": 17,
+   "buys_m5": 2,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -2854,7 +2949,7 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "only 29 trades in the last hour: no real activity"
+    "only 30 trades in the last hour: no real activity"
    ],
    "links": [
     {
@@ -2883,24 +2978,24 @@
    "themes": []
   },
   {
-   "address": "DCuxZQqDdu598vgGsR3gpr1PfGZkec5K8vDQgrWmpump",
-   "symbol": "WIGCAT",
-   "name": "WIGGER CAT",
-   "url": "https://dexscreener.com/solana/dequtoeg3unqxaey8pxarmb5n1gknanu4itzh5nexwwf",
-   "dex": "pumpfun",
+   "address": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
+   "symbol": "NEO",
+   "name": "Neo Bank",
+   "url": "https://dexscreener.com/solana/gg55snrfrmtsuyfbmashqwjkb33zqejegqkfpfn99vuj",
+   "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000009245,
-   "mcap": 9245,
-   "liq": null,
-   "age_h": 25.7,
-   "chg_m5": 17.26,
-   "chg_h1": 17.39,
-   "chg_h24": 93.11,
-   "vol_h1": 609,
-   "buys_h1": 14,
-   "sells_h1": 8,
-   "buys_m5": 7,
-   "sells_m5": 1,
+   "price": 0.000007568,
+   "mcap": 7568,
+   "liq": 4782,
+   "age_h": 35.6,
+   "chg_m5": 0,
+   "chg_h1": -13.35,
+   "chg_h24": -87.58,
+   "vol_h1": 763,
+   "buys_h1": 18,
+   "sells_h1": 16,
+   "buys_m5": 0,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -2908,8 +3003,92 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $9,245 is below $15,000: too early to tell a launch from a dud",
-    "only 22 trades in the last hour: no real activity"
+    "market cap $7,568 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 88% in 24h",
+    "only 34 trades in the last hour: no real activity",
+    "liquidity $4,782 is too thin to exit"
+   ],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798734491211,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK",
+   "symbol": "VOXOL",
+   "name": "Voxol",
+   "url": "https://dexscreener.com/solana/exzlzbac8j2etxttungwkzx6jnzosoufuwodpjlkl8mb",
+   "dex": "meteora",
+   "quote": "SOL",
+   "price": 0.00008972,
+   "mcap": 89723,
+   "liq": 32104,
+   "age_h": 32.6,
+   "chg_m5": -0.06,
+   "chg_h1": 3.23,
+   "chg_h24": 63.35,
+   "vol_h1": 688,
+   "buys_h1": 11,
+   "sells_h1": 4,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 15 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://playvoxol.com/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/playvoxol"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798724154247,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "DCuxZQqDdu598vgGsR3gpr1PfGZkec5K8vDQgrWmpump",
+   "symbol": "WIGCAT",
+   "name": "WIGGER CAT",
+   "url": "https://dexscreener.com/solana/dequtoeg3unqxaey8pxarmb5n1gknanu4itzh5nexwwf",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000008802,
+   "mcap": 8802,
+   "liq": null,
+   "age_h": 25.9,
+   "chg_m5": 0,
+   "chg_h1": 9.96,
+   "chg_h24": 80.38,
+   "vol_h1": 677,
+   "buys_h1": 12,
+   "sells_h1": 11,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $8,802 is below $15,000: too early to tell a launch from a dud",
+    "only 23 trades in the last hour: no real activity"
    ],
    "links": [
     {
@@ -2930,24 +3109,24 @@
    "themes": []
   },
   {
-   "address": "HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump",
-   "symbol": "bSOL",
-   "name": "blood-solana",
-   "url": "https://dexscreener.com/solana/141eddu2d13ttewhbtf5wxnmn4bhmstycfq5kbci659d",
+   "address": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+   "symbol": "MM",
+   "name": "Market Maker",
+   "url": "https://dexscreener.com/solana/bfbcefmwkbjewqm5aycepzfwx9kdtj4zagfsz3jr9dnh",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00001701,
-   "mcap": 16323,
-   "liq": 7529,
-   "age_h": 41.7,
-   "chg_m5": -3.12,
-   "chg_h1": -7.46,
-   "chg_h24": -2.69,
-   "vol_h1": 607,
-   "buys_h1": 10,
-   "sells_h1": 25,
-   "buys_m5": 0,
-   "sells_m5": 4,
+   "price": 0.00003605,
+   "mcap": 34288,
+   "liq": 13599,
+   "age_h": 38,
+   "chg_m5": -0.43,
+   "chg_h1": 1.49,
+   "chg_h24": -85.68,
+   "vol_h1": 627,
+   "buys_h1": 39,
+   "sells_h1": 29,
+   "buys_m5": 2,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -2955,28 +3134,205 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "only 35 trades in the last hour: no real activity",
-    "liquidity $7,529 is too thin to exit"
+    "already dumped: down 86% in 24h"
+   ],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798724154247,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "4Y86oodM3ef3fL4mrwWVxkgtdzSQS6K2sbD7Dde8pump",
+   "symbol": "ZOLTOAD",
+   "name": "Zoltoad AI",
+   "url": "https://dexscreener.com/solana/bw1cyzbmn4yzncyyvy7qdt31oclyuc6quffu3ifq5wpv",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00004108,
+   "mcap": 41040,
+   "liq": 12242,
+   "age_h": 11.5,
+   "chg_m5": -0.47,
+   "chg_h1": 11.14,
+   "chg_h24": 64.17,
+   "vol_h1": 609,
+   "buys_h1": 19,
+   "sells_h1": 18,
+   "buys_m5": 1,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 37 trades in the last hour: no real activity"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://github.com/emberet/blood-solana"
+     "url": "https://zoltoad.com/"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/blood_solana?s=11"
+     "url": "https://x.com/Zoltoad"
     },
     {
-     "type": "twitter",
-     "url": "https://x.com/i/communities/2022402718933959136"
+     "type": "telegram",
+     "url": "https://t.me/TeamZoltoad"
     }
    ],
    "boost": 0,
    "sources": [
-    "community takeover"
+    "new profile"
    ],
-   "first_seen": 1798711247168,
+   "first_seen": 1798731894500,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump",
+   "symbol": "1",
+   "name": "1 meme, 1 day, 1 million",
+   "url": "https://dexscreener.com/solana/8r7yw8gqa69p7z3srgidtt32vte4h996pawxqh181swe",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00001279,
+   "mcap": 12797,
+   "liq": 6520,
+   "age_h": 14.4,
+   "chg_m5": -7.29,
+   "chg_h1": 8.72,
+   "chg_h24": -49.16,
+   "vol_h1": 608,
+   "buys_h1": 47,
+   "sells_h1": 73,
+   "buys_m5": 2,
+   "sells_m5": 6,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $12,797 is below $15,000: too early to tell a launch from a dud",
+    "liquidity $6,520 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://sir.computer/#/pad/7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798722406842,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA",
+   "symbol": "AMM",
+   "name": "Astra Market Making",
+   "url": "https://dexscreener.com/solana/2pfsxeiw5vsj6kyivcta3xdv4nuz337htbokxwdz3y2z",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000001522,
+   "mcap": 1519,
+   "liq": 1484,
+   "age_h": 20.4,
+   "chg_m5": -8.13,
+   "chg_h1": -0.07,
+   "chg_h24": -93.83,
+   "vol_h1": 573,
+   "buys_h1": 9,
+   "sells_h1": 8,
+   "buys_m5": 0,
+   "sells_m5": 3,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,519 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 94% in 24h",
+    "only 17 trades in the last hour: no real activity",
+    "liquidity $1,484 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://astramm.fun/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/AstraMMfun"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798697401365,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+   "symbol": "Cheese",
+   "name": "치즈호랑이",
+   "url": "https://dexscreener.com/solana/9zqxp6khtp1382ccowmrrup1fiuuen5qqp6sxw51zq5a",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00007886,
+   "mcap": 74867,
+   "liq": 22558,
+   "age_h": 273.4,
+   "chg_m5": -0.18,
+   "chg_h1": -6.15,
+   "chg_h24": -6.83,
+   "vol_h1": 571,
+   "buys_h1": 25,
+   "sells_h1": 29,
+   "buys_m5": 0,
+   "sells_m5": 2,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 54 trades in the last hour: no real activity",
+    "11 days old: not early"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://cheeseonpump.fun/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/cheeseonpump"
+    },
+    {
+     "type": "instagram",
+     "url": "https://www.instagram.com/p/DhH-f7EEybk/?img_index=1"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798721548638,
    "buzz": null,
    "themes": []
   },
@@ -2987,18 +3343,18 @@
    "url": "https://dexscreener.com/solana/eqoazygpp64ypuik5rnrcuynbia5cvbpmp2mze1psmtd",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.0001763,
-   "mcap": 165869,
-   "liq": 26818,
-   "age_h": 611,
-   "chg_m5": 1.38,
-   "chg_h1": -0.99,
-   "chg_h24": 21.21,
-   "vol_h1": 592,
-   "buys_h1": 18,
+   "price": 0.0001766,
+   "mcap": 166131,
+   "liq": 26822,
+   "age_h": 611.2,
+   "chg_m5": 0.35,
+   "chg_h1": -1.64,
+   "chg_h24": 19.7,
+   "vol_h1": 557,
+   "buys_h1": 15,
    "sells_h1": 18,
-   "buys_m5": 2,
-   "sells_m5": 1,
+   "buys_m5": 1,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3006,7 +3362,7 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "only 36 trades in the last hour: no real activity",
+    "only 33 trades in the last hour: no real activity",
     "25 days old: not early"
    ],
    "links": [
@@ -3044,149 +3400,21 @@
    "themes": []
   },
   {
-   "address": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-   "symbol": "MM",
-   "name": "Market Maker",
-   "url": "https://dexscreener.com/solana/bfbcefmwkbjewqm5aycepzfwx9kdtj4zagfsz3jr9dnh",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.00003549,
-   "mcap": 33760,
-   "liq": 13495,
-   "age_h": 37.7,
-   "chg_m5": -0.81,
-   "chg_h1": -0.52,
-   "chg_h24": -86.63,
-   "vol_h1": 561,
-   "buys_h1": 30,
-   "sells_h1": 29,
-   "buys_m5": 2,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "already dumped: down 87% in 24h",
-    "only 59 trades in the last hour: no real activity"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798724154247,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump",
+   "address": "xf62YPW9tspM8bRsLVFLKd6MCmScy6FaJrmCooFpump",
    "symbol": "1",
    "name": "1 meme, 1 day, 1 million",
-   "url": "https://dexscreener.com/solana/8r7yw8gqa69p7z3srgidtt32vte4h996pawxqh181swe",
+   "url": "https://dexscreener.com/solana/enadsryxrwbmarbupsw3hj7rqb2ykv5utlwkj1wvm2j9",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00001375,
-   "mcap": 13757,
-   "liq": 6803,
-   "age_h": 14.2,
-   "chg_m5": 1.35,
-   "chg_h1": 15.81,
-   "chg_h24": -45.35,
-   "vol_h1": 529,
-   "buys_h1": 50,
-   "sells_h1": 72,
-   "buys_m5": 4,
-   "sells_m5": 5,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $13,757 is below $15,000: too early to tell a launch from a dud",
-    "liquidity $6,803 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://sir.computer/#/pad/7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798722406842,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump",
-   "symbol": "ATTOP",
-   "name": "Attop.lol",
-   "url": "https://dexscreener.com/solana/f8lnkc9fg6euqfdvkuhbbequ8h6kzfnfbgscdzgvxtmd",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000003554,
-   "mcap": 3555,
-   "liq": 2822,
-   "age_h": 8.6,
+   "price": 0.000002144,
+   "mcap": 1918,
+   "liq": 1965,
+   "age_h": 14.5,
    "chg_m5": 0,
-   "chg_h1": -16.88,
-   "chg_h24": -85.64,
-   "vol_h1": 526,
-   "buys_h1": 9,
-   "sells_h1": 17,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $3,555 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 86% in 24h",
-    "only 26 trades in the last hour: no real activity",
-    "liquidity $2,822 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://attop.lol/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/BuildByAman/status/2138591883970679293"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798730169349,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "5dCE5vPcKbo7w8gaWL3W3szd3fkrQvxeV5rqkhnNpump",
-   "symbol": "Firegoat",
-   "name": "Year of the fire goat ",
-   "url": "https://dexscreener.com/solana/9uqmzjtba3g2ybss48trgzgqi5whepdyrddew6r5egni",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.00000657,
-   "mcap": 6571,
-   "liq": null,
-   "age_h": 3594.1,
-   "chg_m5": 0,
-   "chg_h1": 22.65,
-   "chg_h24": 251,
-   "vol_h1": 491,
-   "buys_h1": 16,
+   "chg_h1": 17.84,
+   "chg_h24": -91.72,
+   "vol_h1": 476,
+   "buys_h1": 4,
    "sells_h1": 5,
    "buys_m5": 0,
    "sells_m5": 0,
@@ -3197,51 +3425,44 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $6,571 is below $15,000: too early to tell a launch from a dud",
-    "only 21 trades in the last hour: no real activity",
-    "150 days old: not early"
+    "market cap $1,918 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 92% in 24h",
+    "only 9 trades in the last hour: no real activity",
+    "liquidity $1,965 is too thin to exit"
    ],
    "links": [
     {
-     "type": "Website",
-     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/"
-    },
-    {
      "type": "twitter",
-     "url": "https://x.com/FireGoat_Sol"
-    },
-    {
-     "type": "telegram",
-     "url": "https://t.me/firegoatog"
+     "url": "https://x.com/yeaknoya/status/2138617290450928116?Yg=i1JxfyFTfFqx-MCpJjE&s=20"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798728445987,
+   "first_seen": 1798721548638,
    "buzz": null,
    "themes": []
   },
   {
-   "address": "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump",
-   "symbol": "VIRUS",
-   "name": "Self-aware Virus",
-   "url": "https://dexscreener.com/solana/hjn5morvqfqsxrkqzpavuwsmztuctf8zmpc9t3mmuxsg",
+   "address": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump",
+   "symbol": "FIREWORK",
+   "name": "Fireworks",
+   "url": "https://dexscreener.com/solana/am3gsmq6mcbhyqxhg2hdrjd2eykw6pbpb3chkpmy6eb",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00001712,
-   "mcap": 17096,
-   "liq": 7595,
-   "age_h": 19.7,
-   "chg_m5": -0.24,
-   "chg_h1": -11.95,
-   "chg_h24": -49.3,
-   "vol_h1": 474,
-   "buys_h1": 29,
-   "sells_h1": 53,
+   "price": 0.000001797,
+   "mcap": 1766,
+   "liq": 1702,
+   "age_h": 8,
+   "chg_m5": 0,
+   "chg_h1": 12.74,
+   "chg_h24": -92.68,
+   "vol_h1": 454,
+   "buys_h1": 10,
+   "sells_h1": 5,
    "buys_m5": 0,
-   "sells_m5": 4,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3249,27 +3470,67 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "liquidity $7,595 is too thin to exit"
+    "market cap $1,766 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 93% in 24h",
+    "only 15 trades in the last hour: no real activity",
+    "liquidity $1,702 is too thin to exit"
    ],
    "links": [
     {
-     "type": "Website",
-     "url": "https://sir.computer/#/pad/GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump"
+     "type": "website",
+     "url": "https://www.fireworkstek.fun/#newyork"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/corpdevv/status/2138538960406098152"
+     "url": "https://x.com/FireworksTek"
     }
    ],
-   "boost": 0,
+   "boost": 30,
    "sources": [
-    "new profile"
+    "paid boost"
    ],
-   "first_seen": 1798703422124,
+   "first_seen": 1798744001944,
    "buzz": null,
-   "themes": [
-    "self"
-   ]
+   "themes": []
+  },
+  {
+   "address": "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump",
+   "symbol": "If ",
+   "name": "What If ",
+   "url": "https://dexscreener.com/solana/f78fqdmpm9ecxzigswmfmste6abf9qeppwuzcddtjg2e",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000009555,
+   "mcap": 9537,
+   "liq": 5321,
+   "age_h": 31.1,
+   "chg_m5": 0,
+   "chg_h1": -0.81,
+   "chg_h24": 59.33,
+   "vol_h1": 365,
+   "buys_h1": 3,
+   "sells_h1": 8,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $9,537 is below $15,000: too early to tell a launch from a dud",
+    "only 11 trades in the last hour: no real activity",
+    "liquidity $5,321 is too thin to exit"
+   ],
+   "links": [],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798728445987,
+   "buzz": null,
+   "themes": []
   },
   {
    "address": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump",
@@ -3278,18 +3539,18 @@
    "url": "https://dexscreener.com/solana/fg1mvybur9hb28qjk7ttrbpgrhhoaw2lqgrybf93aej5",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000004282,
-   "mcap": 4282,
-   "liq": 3260,
-   "age_h": 10.8,
-   "chg_m5": 0.21,
-   "chg_h1": -24.3,
-   "chg_h24": -82.63,
-   "vol_h1": 433,
-   "buys_h1": 29,
-   "sells_h1": 49,
-   "buys_m5": 3,
-   "sells_m5": 3,
+   "price": 0.000004609,
+   "mcap": 4609,
+   "liq": 3421,
+   "age_h": 11.1,
+   "chg_m5": -1.65,
+   "chg_h1": -8.63,
+   "chg_h24": -81.31,
+   "vol_h1": 349,
+   "buys_h1": 32,
+   "sells_h1": 48,
+   "buys_m5": 1,
+   "sells_m5": 6,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3297,9 +3558,9 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $4,282 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 83% in 24h",
-    "liquidity $3,260 is too thin to exit"
+    "market cap $4,609 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 81% in 24h",
+    "liquidity $3,421 is too thin to exit"
    ],
    "links": [
     {
@@ -3319,24 +3580,24 @@
    ]
   },
   {
-   "address": "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump",
-   "symbol": "If ",
-   "name": "What If ",
-   "url": "https://dexscreener.com/solana/f78fqdmpm9ecxzigswmfmste6abf9qeppwuzcddtjg2e",
+   "address": "Gx3LV2cSzMMRtg7YVfihyfvKoC5KWoaKA4tRcPhcpump",
+   "symbol": "suit",
+   "name": "ape in suit",
+   "url": "https://dexscreener.com/solana/clflj2mrwxdtjxayeptbdyd35twz3sickucnekpcg6nn",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000009659,
-   "mcap": 9641,
-   "liq": 5361,
-   "age_h": 30.8,
-   "chg_m5": 1.06,
-   "chg_h1": -2.74,
-   "chg_h24": 51.54,
-   "vol_h1": 399,
-   "buys_h1": 4,
-   "sells_h1": 7,
-   "buys_m5": 1,
-   "sells_m5": 2,
+   "price": 0.000003357,
+   "mcap": 3351,
+   "liq": 2843,
+   "age_h": 9.3,
+   "chg_m5": 1.61,
+   "chg_h1": -0.16,
+   "chg_h24": -86.3,
+   "vol_h1": 326,
+   "buys_h1": 9,
+   "sells_h1": 13,
+   "buys_m5": 5,
+   "sells_m5": 5,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3344,102 +3605,26 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $9,641 is below $15,000: too early to tell a launch from a dud",
-    "only 11 trades in the last hour: no real activity",
-    "liquidity $5,361 is too thin to exit"
-   ],
-   "links": [],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798728445987,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "7AUhpGBtAh6zUhaXh7E4C4yGvkPnGsnfhAiiEzUFpump",
-   "symbol": "LAYERED",
-   "name": "Layered",
-   "url": "https://dexscreener.com/solana/6ztqytfdj2mgxgbrbukx7dswkpymbmlp7kawsfdaltww",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001433,
-   "mcap": 1432,
-   "liq": 1415,
-   "age_h": 35.1,
-   "chg_m5": 0,
-   "chg_h1": 3.63,
-   "chg_h24": -3.78,
-   "vol_h1": 334,
-   "buys_h1": 4,
-   "sells_h1": 3,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,432 is below $15,000: too early to tell a launch from a dud",
-    "only 7 trades in the last hour: no real activity",
-    "liquidity $1,415 is too thin to exit"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798731894500,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "3xQtisEp7AJCztgQzWyACy8sB8kXnYuthxmCg3uWGoaT",
-   "symbol": "火羊",
-   "name": "Fire Goat",
-   "url": "https://dexscreener.com/solana/6imp3nboalfq3bqb4bxawhjysglvvqu2p2updtt54nxr",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001503,
-   "mcap": 1490,
-   "liq": 1467,
-   "age_h": 20.5,
-   "chg_m5": 0,
-   "chg_h1": 2.16,
-   "chg_h24": -94.46,
-   "vol_h1": 309,
-   "buys_h1": 6,
-   "sells_h1": 6,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,490 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 94% in 24h",
-    "only 12 trades in the last hour: no real activity",
-    "liquidity $1,467 is too thin to exit"
+    "market cap $3,351 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 86% in 24h",
+    "only 22 trades in the last hour: no real activity",
+    "liquidity $2,843 is too thin to exit"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://firegoat.lol/"
+     "url": "https://x.com/search?q=2136178557537685735&src=typeahead_click&f=live"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/FireGoatPF"
+     "url": "https://x.com/DarwinXbt/status/2138696064500658420"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798699981577,
+   "first_seen": 1798740532966,
    "buzz": null,
    "themes": []
   },
@@ -3450,17 +3635,17 @@
    "url": "https://dexscreener.com/solana/ez1ercioiqdbx7bkf6qhbdv3nl24gtcjkeabct3smu9m",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00009235,
-   "mcap": 90762,
-   "liq": 22758,
-   "age_h": 146,
-   "chg_m5": 1.25,
-   "chg_h1": -3.96,
-   "chg_h24": 14.66,
-   "vol_h1": 293,
+   "price": 0.00009085,
+   "mcap": 89292,
+   "liq": 22548,
+   "age_h": 146.2,
+   "chg_m5": -2.57,
+   "chg_h1": -5.26,
+   "chg_h24": 18.74,
+   "vol_h1": 320,
    "buys_h1": 12,
-   "sells_h1": 12,
-   "buys_m5": 1,
+   "sells_h1": 13,
+   "buys_m5": 0,
    "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
@@ -3469,7 +3654,7 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "only 24 trades in the last hour: no real activity"
+    "only 25 trades in the last hour: no real activity"
    ],
    "links": [
     {
@@ -3486,22 +3671,72 @@
    "themes": []
   },
   {
-   "address": "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh",
-   "symbol": "TRENCHIES",
-   "name": "Trenchies",
-   "url": "https://dexscreener.com/solana/gc9sdlgdymvbcirpa8s3uhxmhfhq9vsgphdk7fqewgxf",
+   "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+   "symbol": "BABYZOGE",
+   "name": "Baby Zoge",
+   "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
+   "dex": "pumpswap",
+   "quote": "ZEC",
+   "price": 0.0001077,
+   "mcap": 104022,
+   "liq": 30835,
+   "age_h": 122.5,
+   "chg_m5": -1.06,
+   "chg_h1": 0.79,
+   "chg_h24": -16.22,
+   "vol_h1": 290,
+   "buys_h1": 5,
+   "sells_h1": 8,
+   "buys_m5": 1,
+   "sells_m5": 2,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "only 13 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://babyzoge.com/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/babyzogex?s=11"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/babyzoge"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798744001944,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
+   "symbol": "PLUTO",
+   "name": "Pluto ",
+   "url": "https://dexscreener.com/solana/cj3gbvaenrwjjmzrrywvdbd24pexh3fdyqnnm3fec5sq",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000008044,
-   "mcap": 8035,
-   "liq": 4922,
-   "age_h": 17,
+   "price": 0.00003492,
+   "mcap": 34674,
+   "liq": 13057,
+   "age_h": 9611.8,
    "chg_m5": 0,
-   "chg_h1": -1.21,
-   "chg_h24": -68.59,
-   "vol_h1": 219,
-   "buys_h1": 4,
-   "sells_h1": 10,
+   "chg_h1": -5.58,
+   "chg_h24": 26.96,
+   "vol_h1": 266,
+   "buys_h1": 17,
+   "sells_h1": 18,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -3511,10 +3746,61 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $8,035 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 69% in 24h",
-    "only 14 trades in the last hour: no real activity",
-    "liquidity $4,922 is too thin to exit"
+    "only 35 trades in the last hour: no real activity",
+    "400 days old: not early"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://plutoonsolana.xyz/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/plutodogsolana"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/PlutoSolanaPortal"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798692239757,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh",
+   "symbol": "TRENCHIES",
+   "name": "Trenchies",
+   "url": "https://dexscreener.com/solana/gc9sdlgdymvbcirpa8s3uhxmhfhq9vsgphdk7fqewgxf",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000007753,
+   "mcap": 7744,
+   "liq": 4809,
+   "age_h": 17.3,
+   "chg_m5": -0.82,
+   "chg_h1": -4.82,
+   "chg_h24": -69.73,
+   "vol_h1": 252,
+   "buys_h1": 4,
+   "sells_h1": 13,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $7,744 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 70% in 24h",
+    "only 17 trades in the last hour: no real activity",
+    "liquidity $4,809 is too thin to exit"
    ],
    "links": [
     {
@@ -3535,22 +3821,22 @@
    "themes": []
   },
   {
-   "address": "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
-   "symbol": "NEBULA",
-   "name": "NEBULA",
-   "url": "https://dexscreener.com/solana/4ts8tbbwwagcskxldksthtjgnattcoqfmunxam4wswzw",
-   "dex": "pumpswap",
+   "address": "AKvRuCNJ4PJnwizF4Ya58DBiBeNevYzXZySuMu2Apump",
+   "symbol": "BUFO",
+   "name": "Bufo",
+   "url": "https://dexscreener.com/solana/63opfhgngfzks61zxwk5m2acumnvvuw9phv2mf8tg5ti",
+   "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.0000197,
-   "mcap": 13346,
-   "liq": 8258,
-   "age_h": 48.5,
+   "price": 0.00000186,
+   "mcap": 1861,
+   "liq": null,
+   "age_h": 14.9,
    "chg_m5": 0,
-   "chg_h1": 2.72,
-   "chg_h24": -25.62,
-   "vol_h1": 213,
-   "buys_h1": 3,
-   "sells_h1": 4,
+   "chg_h1": -2.02,
+   "chg_h24": -44.78,
+   "vol_h1": 217,
+   "buys_h1": 8,
+   "sells_h1": 10,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -3560,43 +3846,7 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $13,346 is below $15,000: too early to tell a launch from a dud",
-    "only 7 trades in the last hour: no real activity"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798689641410,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "AKvRuCNJ4PJnwizF4Ya58DBiBeNevYzXZySuMu2Apump",
-   "symbol": "BUFO",
-   "name": "Bufo",
-   "url": "https://dexscreener.com/solana/63opfhgngfzks61zxwk5m2acumnvvuw9phv2mf8tg5ti",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.000001879,
-   "mcap": 1880,
-   "liq": null,
-   "age_h": 14.7,
-   "chg_m5": 0.02,
-   "chg_h1": -0.84,
-   "chg_h24": -44.22,
-   "vol_h1": 210,
-   "buys_h1": 8,
-   "sells_h1": 10,
-   "buys_m5": 0,
-   "sells_m5": 1,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,880 is below $15,000: too early to tell a launch from a dud",
+    "market cap $1,861 is below $15,000: too early to tell a launch from a dud",
     "only 18 trades in the last hour: no real activity"
    ],
    "links": [
@@ -3618,6 +3868,150 @@
    "themes": []
   },
   {
+   "address": "CsLFGUcFTu7Ck59U34jbkVWNSjqy3bihSPUEbEYQpump",
+   "symbol": "NKP",
+   "name": "North Korean Potter",
+   "url": "https://dexscreener.com/solana/d8d2gtrwq5qtas3cekgavbjzs9r5te21vysmjxnw45yz",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.00001394,
+   "mcap": 13946,
+   "liq": null,
+   "age_h": 98.2,
+   "chg_m5": 0,
+   "chg_h1": -4.82,
+   "chg_h24": 193,
+   "vol_h1": 215,
+   "buys_h1": 2,
+   "sells_h1": 9,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $13,946 is below $15,000: too early to tell a launch from a dud",
+    "only 11 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://www.northkoreanpotter.com/"
+    },
+    {
+     "type": "THEDEPOT.MEME",
+     "url": "https://thedepot.meme/d/north-korean-potter"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/NKPONPF"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798688766798,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump",
+   "symbol": "ATTOP",
+   "name": "Attop.lol",
+   "url": "https://dexscreener.com/solana/f8lnkc9fg6euqfdvkuhbbequ8h6kzfnfbgscdzgvxtmd",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000003554,
+   "mcap": 3555,
+   "liq": 2822,
+   "age_h": 8.8,
+   "chg_m5": 0,
+   "chg_h1": -17.58,
+   "chg_h24": -85.64,
+   "vol_h1": 213,
+   "buys_h1": 1,
+   "sells_h1": 12,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $3,555 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 86% in 24h",
+    "only 13 trades in the last hour: no real activity",
+    "liquidity $2,822 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://attop.lol/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/BuildByAman/status/2138591883970679293"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798730169349,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "7cxEvmdGfpNPiwDnGzAxikfE9S9EAmUHtMzL2Qijpump",
+   "symbol": "GENUARY",
+   "name": "Generational January",
+   "url": "https://dexscreener.com/solana/4zenrcfy4jaaawvz8dznbwapckaf18twqbcmxz8mskx",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000002606,
+   "mcap": 2606,
+   "liq": null,
+   "age_h": 19.8,
+   "chg_m5": 0,
+   "chg_h1": 1.87,
+   "chg_h24": -61.88,
+   "vol_h1": 212,
+   "buys_h1": 5,
+   "sells_h1": 4,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $2,606 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 62% in 24h",
+    "only 9 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/HonestDeveloped/status/2138541129800855613"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798703422124,
+   "buzz": null,
+   "themes": []
+  },
+  {
    "address": "Ak1vWtusFxUCt2TsLLeLj5GnJtS2ErBzBMsJWwhrpump",
    "symbol": "clanker",
    "name": "clanker",
@@ -3627,15 +4021,15 @@
    "price": 0.000001606,
    "mcap": 1606,
    "liq": 1562,
-   "age_h": 3.4,
-   "chg_m5": 11.04,
+   "age_h": 3.7,
+   "chg_m5": 0,
    "chg_h1": 9.05,
    "chg_h24": -93.28,
    "vol_h1": 202,
    "buys_h1": 3,
    "sells_h1": 3,
-   "buys_m5": 3,
-   "sells_m5": 1,
+   "buys_m5": 0,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3676,10 +4070,10 @@
    "price": 0.000002158,
    "mcap": 2030,
    "liq": 1975,
-   "age_h": 45,
+   "age_h": 45.3,
    "chg_m5": 0,
    "chg_h1": -20.28,
-   "chg_h24": -7.83,
+   "chg_h24": -5.85,
    "vol_h1": 199,
    "buys_h1": 0,
    "sells_h1": 4,
@@ -3704,55 +4098,6 @@
    "themes": []
   },
   {
-   "address": "Gx3LV2cSzMMRtg7YVfihyfvKoC5KWoaKA4tRcPhcpump",
-   "symbol": "suit",
-   "name": "ape in suit",
-   "url": "https://dexscreener.com/solana/clflj2mrwxdtjxayeptbdyd35twz3sickucnekpcg6nn",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000003303,
-   "mcap": 3298,
-   "liq": 2813,
-   "age_h": 9.1,
-   "chg_m5": 0,
-   "chg_h1": -7.75,
-   "chg_h24": -86.52,
-   "vol_h1": 173,
-   "buys_h1": 4,
-   "sells_h1": 12,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $3,298 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 87% in 24h",
-    "only 16 trades in the last hour: no real activity",
-    "liquidity $2,813 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://x.com/search?q=2136178557537685735&src=typeahead_click&f=live"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/DarwinXbt/status/2138696064500658420"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798740532966,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "9E8v4Wctqb8o2ihH1bsnKPF7d43rbB6ZxBdcfQKrpump",
    "symbol": "Enero",
    "name": "Enero",
@@ -3762,15 +4107,15 @@
    "price": 0.0000023,
    "mcap": 2300,
    "liq": null,
-   "age_h": 19.2,
-   "chg_m5": -6.05,
+   "age_h": 19.5,
+   "chg_m5": 0,
    "chg_h1": -10.74,
    "chg_h24": 5.45,
    "vol_h1": 168,
    "buys_h1": 1,
    "sells_h1": 3,
    "buys_m5": 0,
-   "sells_m5": 1,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3806,18 +4151,18 @@
    "url": "https://dexscreener.com/solana/dxgpm5ogzedjxyciqcpdlbbuao5mksukxqkl2fd12bak",
    "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.000003174,
-   "mcap": 3174,
+   "price": 0.000003167,
+   "mcap": 3167,
    "liq": null,
-   "age_h": 19.2,
-   "chg_m5": -2.97,
-   "chg_h1": -11.13,
-   "chg_h24": 54.02,
+   "age_h": 19.4,
+   "chg_m5": -0.11,
+   "chg_h1": -11.63,
+   "chg_h24": 53.69,
    "vol_h1": 165,
-   "buys_h1": 12,
-   "sells_h1": 10,
+   "buys_h1": 8,
+   "sells_h1": 9,
    "buys_m5": 1,
-   "sells_m5": 2,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3825,8 +4170,8 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $3,174 is below $15,000: too early to tell a launch from a dud",
-    "only 22 trades in the last hour: no real activity"
+    "market cap $3,167 is below $15,000: too early to tell a launch from a dud",
+    "only 17 trades in the last hour: no real activity"
    ],
    "links": [
     {
@@ -3853,18 +4198,18 @@
    "url": "https://dexscreener.com/solana/3yp5at5yt4whmoydfxxiotll9okxhctaflb3tzyhh4mf",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000002258,
-   "mcap": 2245,
-   "liq": 2192,
-   "age_h": 5.6,
-   "chg_m5": 2.7,
-   "chg_h1": 13.24,
-   "chg_h24": -90.4,
-   "vol_h1": 156,
+   "price": 0.00000223,
+   "mcap": 2218,
+   "liq": 2171,
+   "age_h": 5.8,
+   "chg_m5": -2,
+   "chg_h1": 13.29,
+   "chg_h24": -90.52,
+   "vol_h1": 157,
    "buys_h1": 6,
-   "sells_h1": 6,
-   "buys_m5": 1,
-   "sells_m5": 0,
+   "sells_h1": 7,
+   "buys_m5": 0,
+   "sells_m5": 2,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -3872,10 +4217,10 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $2,245 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 90% in 24h",
-    "only 12 trades in the last hour: no real activity",
-    "liquidity $2,192 is too thin to exit"
+    "market cap $2,218 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 91% in 24h",
+    "only 13 trades in the last hour: no real activity",
+    "liquidity $2,171 is too thin to exit"
    ],
    "links": [
     {
@@ -3896,22 +4241,22 @@
    "themes": []
   },
   {
-   "address": "EgKLkYGJs7UdzbuLuCAhY5uHc7n7a9iPRrDmYW2pump",
-   "symbol": "Goat",
-   "name": "Goat",
-   "url": "https://dexscreener.com/solana/bviwybc9sj1upmct9yoe2soqrgvevsemes3msudwwdm",
-   "dex": "pumpfun",
+   "address": "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
+   "symbol": "NEBULA",
+   "name": "NEBULA",
+   "url": "https://dexscreener.com/solana/4ts8tbbwwagcskxldksthtjgnattcoqfmunxam4wswzw",
+   "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000002732,
-   "mcap": 2732,
-   "liq": null,
-   "age_h": 20.3,
+   "price": 0.0000197,
+   "mcap": 13346,
+   "liq": 8258,
+   "age_h": 48.7,
    "chg_m5": 0,
-   "chg_h1": -11.79,
-   "chg_h24": 50.02,
-   "vol_h1": 153,
-   "buys_h1": 0,
-   "sells_h1": 3,
+   "chg_h1": 6.14,
+   "chg_h24": -24.95,
+   "vol_h1": 144,
+   "buys_h1": 3,
+   "sells_h1": 2,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -3921,24 +4266,63 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $2,732 is below $15,000: too early to tell a launch from a dud",
-    "only 3 trades in the last hour: no real activity"
+    "market cap $13,346 is below $15,000: too early to tell a launch from a dud",
+    "only 5 trades in the last hour: no real activity"
+   ],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798689641410,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump",
+   "symbol": "10M",
+   "name": "First Coin to 10M in 2027",
+   "url": "https://dexscreener.com/solana/64pjppvkzjdz34owfu33uzanzmd4ngcsmuowee3vdbgy",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000002782,
+   "mcap": 2777,
+   "liq": 2417,
+   "age_h": 3.8,
+   "chg_m5": -2.05,
+   "chg_h1": -0.72,
+   "chg_h24": -88.42,
+   "vol_h1": 137,
+   "buys_h1": 2,
+   "sells_h1": 5,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $2,777 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 88% in 24h",
+    "only 7 trades in the last hour: no real activity",
+    "liquidity $2,417 is too thin to exit"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://www.yearofthegoat.fyi"
+     "url": "https://10m.live/"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/element69420/status/2138528950095872373?R5=6x7e1gdBhPRC4x7BO8o&s=46"
+     "url": "https://x.com/RonnieTradesL/status/2138780834597392525"
     }
    ],
-   "boost": 0,
+   "boost": 10,
    "sources": [
-    "new profile"
+    "new profile",
+    "paid boost"
    ],
-   "first_seen": 1798700841910,
+   "first_seen": 1798761205577,
    "buzz": null,
    "themes": []
   },
@@ -3952,13 +4336,13 @@
    "price": 0.000003039,
    "mcap": 3026,
    "liq": 2604,
-   "age_h": 36.4,
+   "age_h": 36.6,
    "chg_m5": 0,
-   "chg_h1": -6.1,
+   "chg_h1": -7.14,
    "chg_h24": 55.65,
-   "vol_h1": 86,
-   "buys_h1": 1,
-   "sells_h1": 7,
+   "vol_h1": 73,
+   "buys_h1": 0,
+   "sells_h1": 5,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -3969,7 +4353,7 @@
    "concerns": [],
    "red_flags": [
     "market cap $3,026 is below $15,000: too early to tell a launch from a dud",
-    "only 8 trades in the last hour: no real activity",
+    "only 5 trades in the last hour: no real activity",
     "liquidity $2,604 is too thin to exit"
    ],
    "links": [],
@@ -3980,74 +4364,24 @@
    "themes": []
   },
   {
-   "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-   "symbol": "BABYZOGE",
-   "name": "Baby Zoge",
-   "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
+   "address": "65vBDJQagwDVTu2ZTrQhSY68897TDSUEuh3DjBJBpump",
+   "symbol": "REASON",
+   "name": "Reason",
+   "url": "https://dexscreener.com/solana/2qtqfegqbpzkbcvxzk2x3qkyghjmzvszmyk4tpixuefz",
    "dex": "pumpswap",
-   "quote": "ZEC",
-   "price": 0.0001064,
-   "mcap": 102818,
-   "liq": 30545,
-   "age_h": 122.3,
-   "chg_m5": 0,
-   "chg_h1": -0.37,
-   "chg_h24": -17.17,
-   "vol_h1": 84,
-   "buys_h1": 2,
-   "sells_h1": 4,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "only 6 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://babyzoge.com/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/babyzogex?s=11"
-    },
-    {
-     "type": "telegram",
-     "url": "https://t.me/babyzoge"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798744001944,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump",
-   "symbol": "InuYear",
-   "name": "InuYear",
-   "url": "https://dexscreener.com/solana/5aq5636yh45qlfrrjhkc7bqpv5hdssphfpyatwqcmycj",
-   "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.000001937,
-   "mcap": 1937,
-   "liq": null,
-   "age_h": 2.1,
-   "chg_m5": 0,
-   "chg_h1": -6.06,
-   "chg_h24": -23.36,
-   "vol_h1": 78,
-   "buys_h1": 1,
-   "sells_h1": 8,
+   "price": 0.000002394,
+   "mcap": 2395,
+   "liq": 2126,
+   "age_h": 2.2,
+   "chg_m5": -3.04,
+   "chg_h1": -7.75,
+   "chg_h24": -89.99,
+   "vol_h1": 70,
+   "buys_h1": 0,
+   "sells_h1": 10,
    "buys_m5": 0,
-   "sells_m5": 0,
+   "sells_m5": 4,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -4055,17 +4389,19 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,937 is below $15,000: too early to tell a launch from a dud",
-    "only 9 trades in the last hour: no real activity"
+    "market cap $2,395 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 90% in 24h",
+    "only 10 trades in the last hour: no real activity",
+    "liquidity $2,126 is too thin to exit"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://inuyear.fun/"
+     "url": "https://usereason.fun"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/pulse_fadez/status/2138804752561422796?9W=SfSx8nocVnyQtfCYGAY&s=20"
+     "url": "https://x.com/deployonreason"
     }
    ],
    "boost": 0,
@@ -4077,24 +4413,24 @@
    "themes": []
   },
   {
-   "address": "9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq",
-   "symbol": "PLUTO",
-   "name": "Pluto",
-   "url": "https://dexscreener.com/solana/4fw6a9hy7strdyhvexb6ejydaucghkx619ntwwfavc9x",
+   "address": "AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump",
+   "symbol": "testosterone",
+   "name": "testosterone",
+   "url": "https://dexscreener.com/solana/eht61nafxy42bwdqzlyfpgmkfocn3za99cm8j8dpzjmc",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000002558,
-   "mcap": 2554,
-   "liq": 2298,
-   "age_h": 17.6,
-   "chg_m5": -0.7,
-   "chg_h1": -8.8,
-   "chg_h24": -90.24,
-   "vol_h1": 72,
+   "price": 0.000003671,
+   "mcap": 3495,
+   "liq": 2952,
+   "age_h": 40.4,
+   "chg_m5": 0,
+   "chg_h1": -3.47,
+   "chg_h24": -38.57,
+   "vol_h1": 66,
    "buys_h1": 0,
-   "sells_h1": 9,
+   "sells_h1": 2,
    "buys_m5": 0,
-   "sells_m5": 1,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -4102,26 +4438,106 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $2,554 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 90% in 24h",
-    "only 9 trades in the last hour: no real activity",
-    "liquidity $2,298 is too thin to exit"
+    "market cap $3,495 is below $15,000: too early to tell a launch from a dud",
+    "only 2 trades in the last hour: no real activity",
+    "liquidity $2,952 is too thin to exit"
+   ],
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798715539632,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "B19BV2XfNYPtyn4q49wmzxaVnWbjCY8z2t6Kn46Chewn",
+   "symbol": "HEWN",
+   "name": "Hewn",
+   "url": "https://dexscreener.com/solana/3abaecpkdfvzezsms1kwatza7zx2rbksq4xsirotfvjd",
+   "dex": "meteoradbc",
+   "quote": "SOL",
+   "price": 0.000003986,
+   "mcap": 3969,
+   "liq": null,
+   "age_h": 14.4,
+   "chg_m5": 0,
+   "chg_h1": -0.28,
+   "chg_h24": -1.13,
+   "vol_h1": 61,
+   "buys_h1": 0,
+   "sells_h1": 1,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $3,969 is below $15,000: too early to tell a launch from a dud",
+    "only 1 trades in the last hour: no real activity"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://publicdomaincountdown.com/public-domain/pluto-the-moose-hunt-1931-animation"
+     "url": "https://www.hewnsol.fun/"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/PLUTOONSOLL"
+     "url": "https://x.com/hewnsol?s=11"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798709530004,
+   "first_seen": 1798725012649,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump",
+   "symbol": "2027",
+   "name": "2027",
+   "url": "https://dexscreener.com/solana/9u7bqgo93cd8kt5jjhqy447yar9bem8gz4ve1srxs9gj",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000001746,
+   "mcap": 1744,
+   "liq": 1665,
+   "age_h": 2.5,
+   "chg_m5": 0,
+   "chg_h1": -0.57,
+   "chg_h24": -93.33,
+   "vol_h1": 59,
+   "buys_h1": 2,
+   "sells_h1": 7,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,744 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 93% in 24h",
+    "only 9 trades in the last hour: no real activity",
+    "liquidity $1,665 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/ratwizardx/status/2138800639949857227"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798765535849,
    "buzz": null,
    "themes": []
   },
@@ -4132,18 +4548,18 @@
    "url": "https://dexscreener.com/solana/ehz7z9shhuvt1ugektsbws5nxo4rrzxnivdqt4tnxtyf",
    "dex": "pumpswap",
    "quote": "SPCX",
-   "price": 0.0001078,
-   "mcap": 107677,
-   "liq": 29712,
-   "age_h": 21.5,
-   "chg_m5": 0,
-   "chg_h1": 0.23,
-   "chg_h24": 86.19,
-   "vol_h1": 70,
-   "buys_h1": 4,
-   "sells_h1": 4,
+   "price": 0.000108,
+   "mcap": 107851,
+   "liq": 29741,
+   "age_h": 21.8,
+   "chg_m5": -1.26,
+   "chg_h1": -0.42,
+   "chg_h24": 86.49,
+   "vol_h1": 57,
+   "buys_h1": 5,
+   "sells_h1": 3,
    "buys_m5": 0,
-   "sells_m5": 0,
+   "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -4172,234 +4588,6 @@
    "themes": []
   },
   {
-   "address": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump",
-   "symbol": "10M",
-   "name": "First Coin to 10M in 2027",
-   "url": "https://dexscreener.com/solana/64pjppvkzjdz34owfu33uzanzmd4ngcsmuowee3vdbgy",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000003026,
-   "mcap": 3021,
-   "liq": 2568,
-   "age_h": 3.5,
-   "chg_m5": 0,
-   "chg_h1": 6.58,
-   "chg_h24": -87.4,
-   "vol_h1": 68,
-   "buys_h1": 2,
-   "sells_h1": 4,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $3,021 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 87% in 24h",
-    "only 6 trades in the last hour: no real activity",
-    "liquidity $2,568 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://10m.live/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/RonnieTradesL/status/2138780834597392525"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "new profile",
-    "paid boost"
-   ],
-   "first_seen": 1798761205577,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump",
-   "symbol": "2027",
-   "name": "2027",
-   "url": "https://dexscreener.com/solana/9u7bqgo93cd8kt5jjhqy447yar9bem8gz4ve1srxs9gj",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001768,
-   "mcap": 1766,
-   "liq": 1682,
-   "age_h": 2.3,
-   "chg_m5": 0,
-   "chg_h1": 4.53,
-   "chg_h24": -93.25,
-   "vol_h1": 66,
-   "buys_h1": 3,
-   "sells_h1": 6,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,766 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 93% in 24h",
-    "only 9 trades in the last hour: no real activity",
-    "liquidity $1,682 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/ratwizardx/status/2138800639949857227"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798765535849,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump",
-   "symbol": "testosterone",
-   "name": "testosterone",
-   "url": "https://dexscreener.com/solana/eht61nafxy42bwdqzlyfpgmkfocn3za99cm8j8dpzjmc",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000003671,
-   "mcap": 3495,
-   "liq": 2952,
-   "age_h": 40.1,
-   "chg_m5": 0,
-   "chg_h1": -3.47,
-   "chg_h24": -34.84,
-   "vol_h1": 66,
-   "buys_h1": 0,
-   "sells_h1": 2,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $3,495 is below $15,000: too early to tell a launch from a dud",
-    "only 2 trades in the last hour: no real activity",
-    "liquidity $2,952 is too thin to exit"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798715539632,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC",
-   "symbol": "ZOLO",
-   "name": "Justice for Zolo",
-   "url": "https://dexscreener.com/solana/9zw56r5sg2rk5lypcrbckuszuebe1agrns7b3hjzzx5f",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001955,
-   "mcap": 1955,
-   "liq": 1968,
-   "age_h": 18.8,
-   "chg_m5": 0,
-   "chg_h1": -3.8,
-   "chg_h24": -92.01,
-   "vol_h1": 65,
-   "buys_h1": 1,
-   "sells_h1": 2,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,955 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 92% in 24h",
-    "only 3 trades in the last hour: no real activity",
-    "liquidity $1,968 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/Mateusz878787/status/2138549480458760522"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798706035207,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "8sFfA33Pr1s8orCg7qgbymMR2YBwYVjrsTYEiWf7pump",
-   "symbol": "SEMM",
-   "name": "Stock Exchange Market Maker",
-   "url": "https://dexscreener.com/solana/7p4jdhs3qm77nbqfvvwzlgyhhkzwcr5bxwrbhfpogedn",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.000001892,
-   "mcap": 1893,
-   "liq": null,
-   "age_h": 2.1,
-   "chg_m5": 0,
-   "chg_h1": 5.46,
-   "chg_h24": -33.08,
-   "vol_h1": 62,
-   "buys_h1": 1,
-   "sells_h1": 1,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,893 is below $15,000: too early to tell a launch from a dud",
-    "only 2 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://semm.fun"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/UseSEMM"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798766395421,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
    "symbol": "VERITY",
    "name": "Verity",
@@ -4409,13 +4597,13 @@
    "price": 0.00001064,
    "mcap": 10207,
    "liq": 6068,
-   "age_h": 42.1,
+   "age_h": 42.3,
    "chg_m5": 0,
-   "chg_h1": -2.44,
-   "chg_h24": -57.9,
-   "vol_h1": 59,
+   "chg_h1": -0.64,
+   "chg_h24": -58.44,
+   "vol_h1": 56,
    "buys_h1": 2,
-   "sells_h1": 4,
+   "sells_h1": 2,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -4426,13 +4614,62 @@
    "concerns": [],
    "red_flags": [
     "market cap $10,207 is below $15,000: too early to tell a launch from a dud",
-    "only 6 trades in the last hour: no real activity",
+    "only 4 trades in the last hour: no real activity",
     "liquidity $6,068 is too thin to exit"
    ],
    "links": [],
    "boost": 0,
    "sources": [],
    "first_seen": 1798708670216,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "3xQtisEp7AJCztgQzWyACy8sB8kXnYuthxmCg3uWGoaT",
+   "symbol": "火羊",
+   "name": "Fire Goat",
+   "url": "https://dexscreener.com/solana/6imp3nboalfq3bqb4bxawhjysglvvqu2p2updtt54nxr",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000001503,
+   "mcap": 1490,
+   "liq": 1467,
+   "age_h": 20.7,
+   "chg_m5": 0,
+   "chg_h1": -11.9,
+   "chg_h24": -94.46,
+   "vol_h1": 56,
+   "buys_h1": 1,
+   "sells_h1": 3,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,490 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 94% in 24h",
+    "only 4 trades in the last hour: no real activity",
+    "liquidity $1,467 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://firegoat.lol/"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/FireGoatPF"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798699981577,
    "buzz": null,
    "themes": []
   },
@@ -4446,15 +4683,15 @@
    "price": 0.000002091,
    "mcap": 2091,
    "liq": 3037,
-   "age_h": 7.6,
-   "chg_m5": 4.28,
-   "chg_h1": -4.32,
+   "age_h": 7.8,
+   "chg_m5": 0,
+   "chg_h1": -4.09,
    "chg_h24": -91.39,
    "vol_h1": 56,
    "buys_h1": 3,
-   "sells_h1": 6,
-   "buys_m5": 2,
-   "sells_m5": 1,
+   "sells_h1": 5,
+   "buys_m5": 0,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -4464,7 +4701,7 @@
    "red_flags": [
     "market cap $2,091 is below $15,000: too early to tell a launch from a dud",
     "already dumped: down 91% in 24h",
-    "only 9 trades in the last hour: no real activity",
+    "only 8 trades in the last hour: no real activity",
     "liquidity $3,037 is too thin to exit"
    ],
    "links": [
@@ -4486,75 +4723,24 @@
    "themes": []
   },
   {
-   "address": "F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump",
-   "symbol": "LASTCOIN",
-   "name": "The Last Coin",
-   "url": "https://dexscreener.com/solana/hv9fj8n1aghwvtmad8uaq4q4ebktaobwhzcmg6hsy1gc",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.000002742,
-   "mcap": 2742,
-   "liq": null,
-   "age_h": 13,
-   "chg_m5": 0,
-   "chg_h1": -0.22,
-   "chg_h24": 43.51,
-   "vol_h1": 56,
-   "buys_h1": 4,
-   "sells_h1": 8,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $2,742 is below $15,000: too early to tell a launch from a dud",
-    "only 12 trades in the last hour: no real activity"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://www.last-coin.fun/"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/GoatGems/status/2138651478461944226"
-    },
-    {
-     "type": "telegram",
-     "url": "https://t.me/lastcoin_sol"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798730169349,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump",
    "symbol": "RESOLUTION",
    "name": "Resolution",
    "url": "https://dexscreener.com/solana/9gr5qtyrmelbzbzey6tl4udvvss93hdhn5ptp9m9yswq",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000001487,
-   "mcap": 1483,
-   "liq": 1460,
-   "age_h": 4.2,
-   "chg_m5": 0,
-   "chg_h1": 9.28,
-   "chg_h24": -94.08,
-   "vol_h1": 51,
+   "price": 0.000001474,
+   "mcap": 1470,
+   "liq": 1448,
+   "age_h": 4.4,
+   "chg_m5": -0.85,
+   "chg_h1": 8.55,
+   "chg_h24": -94.13,
+   "vol_h1": 54,
    "buys_h1": 2,
    "sells_h1": 3,
    "buys_m5": 0,
-   "sells_m5": 0,
+   "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -4562,10 +4748,10 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,483 is below $15,000: too early to tell a launch from a dud",
+    "market cap $1,470 is below $15,000: too early to tell a launch from a dud",
     "already dumped: down 94% in 24h",
     "only 5 trades in the last hour: no real activity",
-    "liquidity $1,460 is too thin to exit"
+    "liquidity $1,448 is too thin to exit"
    ],
    "links": [
     {
@@ -4586,6 +4772,54 @@
    "themes": []
   },
   {
+   "address": "Ebyd4HZiSJ68L1A8EkQXxvGWdzDy4NiZ5neAfTDbit2U",
+   "symbol": "VAPOR",
+   "name": "Vapor Protocol",
+   "url": "https://dexscreener.com/solana/3m9fdue9p743zt3mlqcylqbpt8hj1fbx5q3zxepcwavb",
+   "dex": "meteora",
+   "quote": "SOL",
+   "price": 0.005093,
+   "mcap": 4957,
+   "liq": 2215,
+   "age_h": 57.8,
+   "chg_m5": 1.18,
+   "chg_h1": 2.63,
+   "chg_h24": 83.55,
+   "vol_h1": 45,
+   "buys_h1": 8,
+   "sells_h1": 1,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $4,957 is below $15,000: too early to tell a launch from a dud",
+    "only 9 trades in the last hour: no real activity",
+    "liquidity $2,215 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://vaporprotocol.io"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/vaporprot"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798731894500,
+   "buzz": null,
+   "themes": []
+  },
+  {
    "address": "8AU2uxxuEWe2mHYmkR6P6Pj6VaBNFRF8Atxi8FYcpump",
    "symbol": "MNN",
    "name": "Meme News Network",
@@ -4595,7 +4829,7 @@
    "price": 0.0001482,
    "mcap": 148176,
    "liq": 23913,
-   "age_h": 23.1,
+   "age_h": 23.4,
    "chg_m5": 0,
    "chg_h1": 0.67,
    "chg_h24": 169,
@@ -4632,22 +4866,22 @@
    "themes": []
   },
   {
-   "address": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump",
-   "symbol": "YUTO",
-   "name": "優斗",
-   "url": "https://dexscreener.com/solana/y3m9u2xdybg4af87mndmjkxvsj9c4a7w4n6nipvcgbs",
-   "dex": "pumpswap",
+   "address": "F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump",
+   "symbol": "LASTCOIN",
+   "name": "The Last Coin",
+   "url": "https://dexscreener.com/solana/hv9fj8n1aghwvtmad8uaq4q4ebktaobwhzcmg6hsy1gc",
+   "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.000002747,
-   "mcap": 2748,
-   "liq": 2469,
-   "age_h": 24.1,
+   "price": 0.000002727,
+   "mcap": 2727,
+   "liq": null,
+   "age_h": 13.2,
    "chg_m5": 0,
-   "chg_h1": 2.46,
-   "chg_h24": -85.61,
-   "vol_h1": 44,
+   "chg_h1": 0.16,
+   "chg_h24": 42.73,
+   "vol_h1": 42,
    "buys_h1": 3,
-   "sells_h1": 3,
+   "sells_h1": 7,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -4657,42 +4891,48 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $2,748 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 86% in 24h",
-    "only 6 trades in the last hour: no real activity",
-    "liquidity $2,469 is too thin to exit"
+    "market cap $2,727 is below $15,000: too early to tell a launch from a dud",
+    "only 10 trades in the last hour: no real activity"
    ],
    "links": [
     {
+     "type": "Website",
+     "url": "https://www.last-coin.fun/"
+    },
+    {
      "type": "twitter",
-     "url": "https://x.com/AxTrades32/status/2138465935824425188?2N=OW0XARvud0WkBzLNXZs&s=20"
+     "url": "https://x.com/GoatGems/status/2138651478461944226"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/lastcoin_sol"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798687038834,
+   "first_seen": 1798730169349,
    "buzz": null,
    "themes": []
   },
   {
-   "address": "Ebyd4HZiSJ68L1A8EkQXxvGWdzDy4NiZ5neAfTDbit2U",
-   "symbol": "VAPOR",
-   "name": "Vapor Protocol",
-   "url": "https://dexscreener.com/solana/3m9fdue9p743zt3mlqcylqbpt8hj1fbx5q3zxepcwavb",
-   "dex": "meteora",
+   "address": "EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump",
+   "symbol": "InuYear",
+   "name": "InuYear",
+   "url": "https://dexscreener.com/solana/5aq5636yh45qlfrrjhkc7bqpv5hdssphfpyatwqcmycj",
+   "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.00506,
-   "mcap": 4925,
-   "liq": 2210,
-   "age_h": 57.6,
+   "price": 0.000001937,
+   "mcap": 1937,
+   "liq": null,
+   "age_h": 2.3,
    "chg_m5": 0,
-   "chg_h1": 1.99,
-   "chg_h24": 82.38,
-   "vol_h1": 43,
-   "buys_h1": 9,
-   "sells_h1": 3,
+   "chg_h1": -2.44,
+   "chg_h24": -23.36,
+   "vol_h1": 40,
+   "buys_h1": 1,
+   "sells_h1": 5,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -4702,67 +4942,17 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $4,925 is below $15,000: too early to tell a launch from a dud",
-    "only 12 trades in the last hour: no real activity",
-    "liquidity $2,210 is too thin to exit"
+    "market cap $1,937 is below $15,000: too early to tell a launch from a dud",
+    "only 6 trades in the last hour: no real activity"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://vaporprotocol.io"
+     "url": "https://inuyear.fun/"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/vaporprot"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798731894500,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "65vBDJQagwDVTu2ZTrQhSY68897TDSUEuh3DjBJBpump",
-   "symbol": "REASON",
-   "name": "Reason",
-   "url": "https://dexscreener.com/solana/2qtqfegqbpzkbcvxzk2x3qkyghjmzvszmyk4tpixuefz",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000002505,
-   "mcap": 2506,
-   "liq": 2199,
-   "age_h": 2,
-   "chg_m5": 0,
-   "chg_h1": -4.61,
-   "chg_h24": -89.52,
-   "vol_h1": 43,
-   "buys_h1": 0,
-   "sells_h1": 6,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $2,506 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 90% in 24h",
-    "only 6 trades in the last hour: no real activity",
-    "liquidity $2,199 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://usereason.fun"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/deployonreason"
+     "url": "https://x.com/pulse_fadez/status/2138804752561422796?9W=SfSx8nocVnyQtfCYGAY&s=20"
     }
    ],
    "boost": 0,
@@ -4770,44 +4960,6 @@
     "new profile"
    ],
    "first_seen": 1798766395421,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump",
-   "symbol": "67",
-   "name": "NEW YEAR ",
-   "url": "https://dexscreener.com/solana/drvqfxzsfkau6zfs9kvwtbvnpmjfcviouwr7j4rkjzpf",
-   "dex": "pumpfun",
-   "quote": "SOL",
-   "price": 0.000002136,
-   "mcap": 2136,
-   "liq": null,
-   "age_h": 25.1,
-   "chg_m5": 0,
-   "chg_h1": -4.22,
-   "chg_h24": -15.49,
-   "vol_h1": 41,
-   "buys_h1": 0,
-   "sells_h1": 1,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $2,136 is below $15,000: too early to tell a launch from a dud",
-    "only 1 trades in the last hour: no real activity"
-   ],
-   "links": [],
-   "boost": 30,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798690502247,
    "buzz": null,
    "themes": []
   },
@@ -4821,10 +4973,10 @@
    "price": 0.0002052,
    "mcap": 198346,
    "liq": 38532,
-   "age_h": 49.4,
+   "age_h": 49.6,
    "chg_m5": 0,
    "chg_h1": 0.01,
-   "chg_h24": 7.72,
+   "chg_h24": -11.45,
    "vol_h1": 38,
    "buys_h1": 0,
    "sells_h1": 1,
@@ -4847,20 +4999,20 @@
    "themes": []
   },
   {
-   "address": "4T8qxcs7bbor4J1ZiCBiNuxdkvzc6CSxsJKFsPZRpump",
-   "symbol": "GOAT",
-   "name": "Goatcoin",
-   "url": "https://dexscreener.com/solana/98ddfdotbirc7qvxzklmne7kpfjqxzvw3xhfrsah1ljs",
+   "address": "7AUhpGBtAh6zUhaXh7E4C4yGvkPnGsnfhAiiEzUFpump",
+   "symbol": "LAYERED",
+   "name": "Layered",
+   "url": "https://dexscreener.com/solana/6ztqytfdj2mgxgbrbukx7dswkpymbmlp7kawsfdaltww",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000003194,
-   "mcap": 3195,
-   "liq": 2637,
-   "age_h": 14.2,
+   "price": 0.000001433,
+   "mcap": 1432,
+   "liq": 1415,
+   "age_h": 35.4,
    "chg_m5": 0,
-   "chg_h1": 2.89,
-   "chg_h24": -87.51,
-   "vol_h1": 37,
+   "chg_h1": -10.27,
+   "chg_h24": -3.78,
+   "vol_h1": 36,
    "buys_h1": 1,
    "sells_h1": 2,
    "buys_m5": 0,
@@ -4872,66 +5024,14 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $3,195 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 88% in 24h",
+    "market cap $1,432 is below $15,000: too early to tell a launch from a dud",
     "only 3 trades in the last hour: no real activity",
-    "liquidity $2,637 is too thin to exit"
+    "liquidity $1,415 is too thin to exit"
    ],
    "links": [],
    "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798710388270,
-   "buzz": null,
-   "themes": []
-  },
-  {
-   "address": "54fi1369ADjygAFZ8isizfSqYGNQxts4mEh6Tm3wpump",
-   "symbol": "SOLTUBE",
-   "name": "SolTube",
-   "url": "https://dexscreener.com/solana/9h4bkzrrwzxptafgtpqxmg928fcxwb3jwx9qpvden8cs",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001781,
-   "mcap": 1782,
-   "liq": 1750,
-   "age_h": 13.6,
-   "chg_m5": 0,
-   "chg_h1": -2.62,
-   "chg_h24": -93.01,
-   "vol_h1": 33,
-   "buys_h1": 0,
-   "sells_h1": 2,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,782 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 93% in 24h",
-    "only 2 trades in the last hour: no real activity",
-    "liquidity $1,750 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://soltube.app/upload"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/SolTubeApp"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798725012649,
+   "sources": [],
+   "first_seen": 1798731894500,
    "buzz": null,
    "themes": []
   },
@@ -4945,7 +5045,7 @@
    "price": 0.000001837,
    "mcap": 1770,
    "liq": 1772,
-   "age_h": 44.4,
+   "age_h": 44.6,
    "chg_m5": 0,
    "chg_h1": -3.83,
    "chg_h24": 3.98,
@@ -4973,22 +5073,22 @@
    "themes": []
   },
   {
-   "address": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
-   "symbol": "GMP",
-   "name": "Grok Manhattan Project",
-   "url": "https://dexscreener.com/solana/akf4wkrs8g5ghenwe4fes7bcez4drixcuqohrdcbijj7",
+   "address": "54fi1369ADjygAFZ8isizfSqYGNQxts4mEh6Tm3wpump",
+   "symbol": "SOLTUBE",
+   "name": "SolTube",
+   "url": "https://dexscreener.com/solana/9h4bkzrrwzxptafgtpqxmg928fcxwb3jwx9qpvden8cs",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000001249,
-   "mcap": 1249,
-   "liq": 1325,
-   "age_h": 3.1,
+   "price": 0.00000174,
+   "mcap": 1741,
+   "liq": 1717,
+   "age_h": 13.8,
    "chg_m5": 0,
-   "chg_h1": -2.57,
-   "chg_h24": -95.05,
+   "chg_h1": -4.18,
+   "chg_h24": -93.17,
    "vol_h1": 32,
    "buys_h1": 0,
-   "sells_h1": 1,
+   "sells_h1": 2,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -4998,22 +5098,26 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,249 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 95% in 24h",
-    "only 1 trades in the last hour: no real activity",
-    "liquidity $1,325 is too thin to exit"
+    "market cap $1,741 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 93% in 24h",
+    "only 2 trades in the last hour: no real activity",
+    "liquidity $1,717 is too thin to exit"
    ],
    "links": [
     {
+     "type": "Website",
+     "url": "https://soltube.app/upload"
+    },
+    {
      "type": "twitter",
-     "url": "https://x.com/elonmusk/status/2138723985147982294"
+     "url": "https://x.com/SolTubeApp"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798763815613,
+   "first_seen": 1798725012649,
    "buzz": null,
    "themes": []
   },
@@ -5027,7 +5131,7 @@
    "price": 0.000001803,
    "mcap": 1801,
    "liq": 1720,
-   "age_h": 10,
+   "age_h": 10.2,
    "chg_m5": 0,
    "chg_h1": -3.49,
    "chg_h24": -93.71,
@@ -5067,22 +5171,22 @@
    "themes": []
   },
   {
-   "address": "AyrLWJoNUCD1zA2ywKpVTx2E4gMQTBxh5nFckUN6pump",
-   "symbol": "RN",
-   "name": "Roblox News",
-   "url": "https://dexscreener.com/solana/bwrgdewiv8kvurt7vhkcof5w1qoynsrhs2ztzbwwax8c",
-   "dex": "pumpfun",
+   "address": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump",
+   "symbol": "YUTO",
+   "name": "優斗",
+   "url": "https://dexscreener.com/solana/y3m9u2xdybg4af87mndmjkxvsj9c4a7w4n6nipvcgbs",
+   "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000001764,
-   "mcap": 1765,
-   "liq": null,
-   "age_h": 1.4,
+   "price": 0.000002747,
+   "mcap": 2748,
+   "liq": 2469,
+   "age_h": 24.3,
    "chg_m5": 0,
-   "chg_h1": -2.13,
-   "chg_h24": 2.38,
-   "vol_h1": 27,
-   "buys_h1": 0,
-   "sells_h1": 4,
+   "chg_h1": -0.12,
+   "chg_h24": -95.72,
+   "vol_h1": 31,
+   "buys_h1": 2,
+   "sells_h1": 3,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -5092,24 +5196,15 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,765 is below $15,000: too early to tell a launch from a dud",
-    "only 4 trades in the last hour: no real activity"
+    "market cap $2,748 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 96% in 24h",
+    "only 5 trades in the last hour: no real activity",
+    "liquidity $2,469 is too thin to exit"
    ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://robloxnews.fun"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/StaticcsSOL/status/2138815203559018686?Ob=xwwU3wqs5mcNJt5-_YQ&s=20"
-    }
-   ],
+   "links": [],
    "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798768974458,
+   "sources": [],
+   "first_seen": 1798774132491,
    "buzz": null,
    "themes": []
   },
@@ -5123,7 +5218,7 @@
    "price": 0.000001548,
    "mcap": 1547,
    "liq": 1510,
-   "age_h": 19.4,
+   "age_h": 19.6,
    "chg_m5": 0,
    "chg_h1": 7.87,
    "chg_h24": -93.83,
@@ -5169,18 +5264,18 @@
    "url": "https://dexscreener.com/solana/cipvkejbkry5qfhfhsbeijd494uusfhspj1w4yuynhqh",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00000155,
-   "mcap": 1548,
-   "liq": 1529,
-   "age_h": 22.4,
-   "chg_m5": 0,
-   "chg_h1": 3.56,
-   "chg_h24": -94.43,
+   "price": 0.000001531,
+   "mcap": 1528,
+   "liq": 1513,
+   "age_h": 22.7,
+   "chg_m5": -1.25,
+   "chg_h1": 2.27,
+   "chg_h24": -94.5,
    "vol_h1": 24,
    "buys_h1": 2,
-   "sells_h1": 0,
+   "sells_h1": 1,
    "buys_m5": 0,
-   "sells_m5": 0,
+   "sells_m5": 1,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -5188,10 +5283,10 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,548 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 94% in 24h",
-    "only 2 trades in the last hour: no real activity",
-    "liquidity $1,529 is too thin to exit"
+    "market cap $1,528 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 95% in 24h",
+    "only 3 trades in the last hour: no real activity",
+    "liquidity $1,513 is too thin to exit"
    ],
    "links": [
     {
@@ -5212,24 +5307,24 @@
    "themes": []
   },
   {
-   "address": "27oigFPt9uXqDYkMETm1KBwwMrAvrk4XtsbKJgT9pump",
-   "symbol": "stickman",
-   "name": "stickman",
-   "url": "https://dexscreener.com/solana/hzhyupzmuwrs4htvboucjjlumidnghgsvchpmmdga16f",
+   "address": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
+   "symbol": "HANDS",
+   "name": "TwoHands",
+   "url": "https://dexscreener.com/solana/7vnvdblwz5qcpchvhc3t9zxz9inwd9uo2qdmgre5flaf",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00001721,
-   "mcap": 14745,
-   "liq": 7721,
-   "age_h": 1144.6,
-   "chg_m5": -0.17,
-   "chg_h1": -1.05,
-   "chg_h24": -16.9,
+   "price": 0.000005557,
+   "mcap": 5552,
+   "liq": 4325,
+   "age_h": 35.2,
+   "chg_m5": 0,
+   "chg_h1": 2.42,
+   "chg_h24": -55.68,
    "vol_h1": 23,
-   "buys_h1": 1,
-   "sells_h1": 4,
+   "buys_h1": 2,
+   "sells_h1": 3,
    "buys_m5": 0,
-   "sells_m5": 1,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -5237,30 +5332,14 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $14,745 is below $15,000: too early to tell a launch from a dud",
+    "market cap $5,552 is below $15,000: too early to tell a launch from a dud",
     "only 5 trades in the last hour: no real activity",
-    "48 days old: not early",
-    "liquidity $7,721 is too thin to exit"
+    "liquidity $4,325 is too thin to exit"
    ],
-   "links": [
-    {
-     "type": "website",
-     "url": "https://stickmanarmy.net"
-    },
-    {
-     "type": "website",
-     "url": "https://x.com/i/communities/2038582504148627459"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/stickman_PF"
-    }
-   ],
-   "boost": 10,
-   "sources": [
-    "paid boost"
-   ],
-   "first_seen": 1798752604246,
+   "links": [],
+   "boost": 0,
+   "sources": [],
+   "first_seen": 1798735355396,
    "buzz": null,
    "themes": []
   },
@@ -5274,7 +5353,7 @@
    "price": 0.000002119,
    "mcap": 2120,
    "liq": null,
-   "age_h": 12.5,
+   "age_h": 12.7,
    "chg_m5": 0,
    "chg_h1": -1.43,
    "chg_h24": 7.54,
@@ -5312,71 +5391,22 @@
    "themes": []
   },
   {
-   "address": "5EhtvHrCDcnvKDQNAjuLpR7vETabATV3F5a4kUqWpump",
-   "symbol": "HODL",
-   "name": "Hold On for Dear Life",
-   "url": "https://dexscreener.com/solana/5dshzvkgarmt9resdovhb6a47wtzlxmfhe33qjnrws78",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001481,
-   "mcap": 1482,
-   "liq": 1456,
-   "age_h": 15,
-   "chg_m5": 0,
-   "chg_h1": 3.57,
-   "chg_h24": -94.27,
-   "vol_h1": 22,
-   "buys_h1": 1,
-   "sells_h1": 0,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,482 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 94% in 24h",
-    "only 1 trades in the last hour: no real activity",
-    "liquidity $1,456 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "Website",
-     "url": "https://proofofhodl.fun"
-    },
-    {
-     "type": "twitter",
-     "url": "https://x.com/hodlaifun"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798718973040,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "5BiNZFKEQQUepYmoo5usenkLMNnXMcrxtmajM9V8pump",
    "symbol": "Signal",
    "name": "Signal",
    "url": "https://dexscreener.com/solana/fvdpdcnkqgtbmyyqmhkdjtp3u4wrwuudqyptrqgd9qg8",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000002189,
-   "mcap": 2187,
-   "liq": 2038,
-   "age_h": 14.5,
+   "price": 0.000002152,
+   "mcap": 2149,
+   "liq": 2010,
+   "age_h": 14.7,
    "chg_m5": 0,
-   "chg_h1": 1.22,
-   "chg_h24": -91.23,
-   "vol_h1": 19,
+   "chg_h1": -0.51,
+   "chg_h24": -91.38,
+   "vol_h1": 22,
    "buys_h1": 2,
-   "sells_h1": 2,
+   "sells_h1": 3,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -5386,10 +5416,10 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $2,187 is below $15,000: too early to tell a launch from a dud",
+    "market cap $2,149 is below $15,000: too early to tell a launch from a dud",
     "already dumped: down 91% in 24h",
-    "only 4 trades in the last hour: no real activity",
-    "liquidity $2,038 is too thin to exit"
+    "only 5 trades in the last hour: no real activity",
+    "liquidity $2,010 is too thin to exit"
    ],
    "links": [
     {
@@ -5410,22 +5440,71 @@
    "themes": []
   },
   {
-   "address": "AL1tEWNWANGmtXLGk1cVj3x9bsP3H54U35Mfu1vVLAMo",
-   "symbol": "LAMOO",
-   "name": "???",
-   "url": "https://dexscreener.com/solana/6mqt6doi1kx9tbyclaag2ebfqxvgqfh985ond1rasmeh",
-   "dex": "meteoradbc",
+   "address": "9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq",
+   "symbol": "PLUTO",
+   "name": "Pluto",
+   "url": "https://dexscreener.com/solana/4fw6a9hy7strdyhvexb6ejydaucghkx619ntwwfavc9x",
+   "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000005334,
-   "mcap": 5335,
-   "liq": null,
-   "age_h": 11.5,
-   "chg_m5": 0,
-   "chg_h1": 0.89,
-   "chg_h24": 241,
-   "vol_h1": 15,
+   "price": 0.000002634,
+   "mcap": 2630,
+   "liq": 2347,
+   "age_h": 17.9,
+   "chg_m5": 1.52,
+   "chg_h1": 1.54,
+   "chg_h24": -89.95,
+   "vol_h1": 21,
    "buys_h1": 2,
-   "sells_h1": 0,
+   "sells_h1": 7,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $2,630 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 90% in 24h",
+    "only 9 trades in the last hour: no real activity",
+    "liquidity $2,347 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://publicdomaincountdown.com/public-domain/pluto-the-moose-hunt-1931-animation"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/PLUTOONSOLL"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798709530004,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "27oigFPt9uXqDYkMETm1KBwwMrAvrk4XtsbKJgT9pump",
+   "symbol": "stickman",
+   "name": "stickman",
+   "url": "https://dexscreener.com/solana/hzhyupzmuwrs4htvboucjjlumidnghgsvchpmmdga16f",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.00001721,
+   "mcap": 14745,
+   "liq": 7721,
+   "age_h": 1144.8,
+   "chg_m5": 0,
+   "chg_h1": 0.04,
+   "chg_h24": -16.75,
+   "vol_h1": 20,
+   "buys_h1": 1,
+   "sells_h1": 3,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -5435,24 +5514,79 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $5,335 is below $15,000: too early to tell a launch from a dud",
-    "only 2 trades in the last hour: no real activity"
+    "market cap $14,745 is below $15,000: too early to tell a launch from a dud",
+    "only 4 trades in the last hour: no real activity",
+    "48 days old: not early",
+    "liquidity $7,721 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "website",
+     "url": "https://stickmanarmy.net"
+    },
+    {
+     "type": "website",
+     "url": "https://x.com/i/communities/2038582504148627459"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/stickman_PF"
+    }
+   ],
+   "boost": 10,
+   "sources": [
+    "paid boost"
+   ],
+   "first_seen": 1798752604246,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC",
+   "symbol": "ZOLO",
+   "name": "Justice for Zolo",
+   "url": "https://dexscreener.com/solana/9zw56r5sg2rk5lypcrbckuszuebe1agrns7b3hjzzx5f",
+   "dex": "pumpswap",
+   "quote": "SOL",
+   "price": 0.000001955,
+   "mcap": 1955,
+   "liq": 1968,
+   "age_h": 19,
+   "chg_m5": 0,
+   "chg_h1": -0.58,
+   "chg_h24": -92.01,
+   "vol_h1": 16,
+   "buys_h1": 1,
+   "sells_h1": 1,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,955 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 92% in 24h",
+    "only 2 trades in the last hour: no real activity",
+    "liquidity $1,968 is too thin to exit"
    ],
    "links": [
     {
      "type": "Website",
-     "url": "https://lamoo.app/"
+     "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/"
     },
     {
      "type": "twitter",
-     "url": "https://x.com/LamooApp"
+     "url": "https://x.com/Mateusz878787/status/2138549480458760522"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798733624601,
+   "first_seen": 1798706035207,
    "buzz": null,
    "themes": []
   },
@@ -5466,7 +5600,7 @@
    "price": 0.000001465,
    "mcap": 1434,
    "liq": 1470,
-   "age_h": 12.6,
+   "age_h": 12.8,
    "chg_m5": 0,
    "chg_h1": 3.21,
    "chg_h24": -94.36,
@@ -5515,7 +5649,7 @@
    "price": 0.000001522,
    "mcap": 1523,
    "liq": 1487,
-   "age_h": 20.1,
+   "age_h": 20.4,
    "chg_m5": 0,
    "chg_h1": 1.61,
    "chg_h24": -93.98,
@@ -5551,19 +5685,64 @@
    "themes": []
   },
   {
-   "address": "xf62YPW9tspM8bRsLVFLKd6MCmScy6FaJrmCooFpump",
-   "symbol": "1",
-   "name": "1 meme, 1 day, 1 million",
-   "url": "https://dexscreener.com/solana/enadsryxrwbmarbupsw3hj7rqb2ykv5utlwkj1wvm2j9",
+   "address": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump",
+   "symbol": "2027",
+   "name": "100m MC Before 2027",
+   "url": "https://dexscreener.com/solana/9rnf4a3mbzdfx7yd8ue8kcmbkfswaqwis4icj1npw1zx",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.00000178,
-   "mcap": 1593,
-   "liq": 1689,
-   "age_h": 14.3,
+   "price": 0.000001465,
+   "mcap": 1466,
+   "liq": 1467,
+   "age_h": 7.1,
+   "chg_m5": -0.63,
+   "chg_h1": -1.14,
+   "chg_h24": -93.94,
+   "vol_h1": 11,
+   "buys_h1": 0,
+   "sells_h1": 4,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,466 is below $15,000: too early to tell a launch from a dud",
+    "already dumped: down 94% in 24h",
+    "only 4 trades in the last hour: no real activity",
+    "liquidity $1,467 is too thin to exit"
+   ],
+   "links": [
+    {
+     "type": "twitter",
+     "url": "https://x.com/humanevolvd/status/2138731937581908143?2A=uFfbT5XxzwRk1JEQqCI&s=46"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798749163800,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "35a7pW3nCriqGhGMFT8hePjTJyRY3tcTvbHoFmsHpump",
+   "symbol": "Kiribati",
+   "name": "Republic of Kiribati",
+   "url": "https://dexscreener.com/solana/dk6vbrtho1m6qvrezm48cjntdcuccmn3slusmpc19czg",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000001751,
+   "mcap": 1752,
+   "liq": null,
+   "age_h": 17.1,
    "chg_m5": 0,
-   "chg_h1": -2.15,
-   "chg_h24": -93.12,
+   "chg_h1": -0.87,
+   "chg_h24": -35.27,
    "vol_h1": 11,
    "buys_h1": 0,
    "sells_h1": 2,
@@ -5576,22 +5755,71 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,593 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 93% in 24h",
-    "only 2 trades in the last hour: no real activity",
-    "liquidity $1,689 is too thin to exit"
+    "market cap $1,752 is below $15,000: too early to tell a launch from a dud",
+    "only 2 trades in the last hour: no real activity"
    ],
    "links": [
     {
+     "type": "Website",
+     "url": "https://x.com/KiribatiGov/status/1860565141131264422"
+    },
+    {
      "type": "twitter",
-     "url": "https://x.com/yeaknoya/status/2138617290450928116?Yg=i1JxfyFTfFqx-MCpJjE&s=20"
+     "url": "https://x.com/cod_devz/status/2138581752289366276"
     }
    ],
    "boost": 0,
    "sources": [
     "new profile"
    ],
-   "first_seen": 1798721548638,
+   "first_seen": 1798712964143,
+   "buzz": null,
+   "themes": []
+  },
+  {
+   "address": "AyrLWJoNUCD1zA2ywKpVTx2E4gMQTBxh5nFckUN6pump",
+   "symbol": "RN",
+   "name": "Roblox News",
+   "url": "https://dexscreener.com/solana/bwrgdewiv8kvurt7vhkcof5w1qoynsrhs2ztzbwwax8c",
+   "dex": "pumpfun",
+   "quote": "SOL",
+   "price": 0.000001764,
+   "mcap": 1765,
+   "liq": null,
+   "age_h": 1.6,
+   "chg_m5": 0,
+   "chg_h1": -0.29,
+   "chg_h24": 2.38,
+   "vol_h1": 9,
+   "buys_h1": 0,
+   "sells_h1": 3,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "holders": null,
+   "top10_pct": null,
+   "score": 0,
+   "verdict": "SKIP",
+   "reasons": [],
+   "concerns": [],
+   "red_flags": [
+    "market cap $1,765 is below $15,000: too early to tell a launch from a dud",
+    "only 3 trades in the last hour: no real activity"
+   ],
+   "links": [
+    {
+     "type": "Website",
+     "url": "https://robloxnews.fun"
+    },
+    {
+     "type": "twitter",
+     "url": "https://x.com/StaticcsSOL/status/2138815203559018686?Ob=xwwU3wqs5mcNJt5-_YQ&s=20"
+    }
+   ],
+   "boost": 0,
+   "sources": [
+    "new profile"
+   ],
+   "first_seen": 1798768974458,
    "buzz": null,
    "themes": []
   },
@@ -5605,12 +5833,12 @@
    "price": 0.00007143,
    "mcap": 70566,
    "liq": 24045,
-   "age_h": 7160,
+   "age_h": 7160.2,
    "chg_m5": 0,
-   "chg_h1": -0.13,
-   "chg_h24": 26.17,
-   "vol_h1": 10,
-   "buys_h1": 1,
+   "chg_h1": -1.43,
+   "chg_h24": 26.39,
+   "vol_h1": 9,
+   "buys_h1": 0,
    "sells_h1": 1,
    "buys_m5": 0,
    "sells_m5": 0,
@@ -5621,7 +5849,7 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "only 2 trades in the last hour: no real activity",
+    "only 1 trades in the last hour: no real activity",
     "298 days old: not early"
    ],
    "links": [
@@ -5676,7 +5904,7 @@
    "price": 0.000001968,
    "mcap": 1966,
    "liq": 1858,
-   "age_h": 17.1,
+   "age_h": 17.3,
    "chg_m5": 0,
    "chg_h1": -0.3,
    "chg_h24": -92.34,
@@ -5712,67 +5940,22 @@
    "themes": []
   },
   {
-   "address": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump",
-   "symbol": "2027",
-   "name": "100m MC Before 2027",
-   "url": "https://dexscreener.com/solana/9rnf4a3mbzdfx7yd8ue8kcmbkfswaqwis4icj1npw1zx",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001474,
-   "mcap": 1475,
-   "liq": 1476,
-   "age_h": 6.9,
-   "chg_m5": 0,
-   "chg_h1": -0.51,
-   "chg_h24": -93.9,
-   "vol_h1": 6,
-   "buys_h1": 0,
-   "sells_h1": 3,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,475 is below $15,000: too early to tell a launch from a dud",
-    "already dumped: down 94% in 24h",
-    "only 3 trades in the last hour: no real activity",
-    "liquidity $1,476 is too thin to exit"
-   ],
-   "links": [
-    {
-     "type": "twitter",
-     "url": "https://x.com/humanevolvd/status/2138731937581908143?2A=uFfbT5XxzwRk1JEQqCI&s=46"
-    }
-   ],
-   "boost": 0,
-   "sources": [
-    "new profile"
-   ],
-   "first_seen": 1798749163800,
-   "buzz": null,
-   "themes": []
-  },
-  {
    "address": "Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump",
    "symbol": "goat1101",
    "name": "venicegoat",
    "url": "https://dexscreener.com/solana/d6laastqucauaxafwo2lgqujdgje1cxdfbd3sbdk7pot",
    "dex": "pumpfun",
    "quote": "SOL",
-   "price": 0.000001748,
+   "price": 0.000001747,
    "mcap": 1748,
    "liq": null,
-   "age_h": 3.5,
+   "age_h": 3.7,
    "chg_m5": 0,
-   "chg_h1": 0.68,
+   "chg_h1": -0.03,
    "chg_h24": -83.22,
    "vol_h1": 6,
-   "buys_h1": 1,
-   "sells_h1": 0,
+   "buys_h1": 0,
+   "sells_h1": 1,
    "buys_m5": 0,
    "sells_m5": 0,
    "holders": null,
@@ -5814,15 +5997,15 @@
    "price": 0.000001915,
    "mcap": 1916,
    "liq": null,
-   "age_h": 1.7,
-   "chg_m5": 0.01,
-   "chg_h1": 0.2,
+   "age_h": 2,
+   "chg_m5": 0,
+   "chg_h1": 0.4,
    "chg_h24": 14.93,
-   "vol_h1": 6,
+   "vol_h1": 5,
    "buys_h1": 2,
-   "sells_h1": 5,
-   "buys_m5": 1,
-   "sells_m5": 2,
+   "sells_h1": 3,
+   "buys_m5": 0,
+   "sells_m5": 0,
    "holders": null,
    "top10_pct": null,
    "score": 0,
@@ -5831,7 +6014,7 @@
    "concerns": [],
    "red_flags": [
     "market cap $1,916 is below $15,000: too early to tell a launch from a dud",
-    "only 7 trades in the last hour: no real activity"
+    "only 5 trades in the last hour: no real activity"
    ],
    "links": [
     {
@@ -5858,16 +6041,16 @@
    "url": "https://dexscreener.com/solana/fghzsceps6qxmoqu1bvwirbyxrljz9i8idjjgrkahckb",
    "dex": "pumpswap",
    "quote": "SOL",
-   "price": 0.000001745,
-   "mcap": 1737,
-   "liq": 1666,
-   "age_h": 2.7,
-   "chg_m5": 0.02,
-   "chg_h1": 0.17,
-   "chg_h24": -93.27,
-   "vol_h1": 3,
+   "price": 0.000001738,
+   "mcap": 1731,
+   "liq": 1660,
+   "age_h": 2.9,
+   "chg_m5": -0.36,
+   "chg_h1": -0.18,
+   "chg_h24": -93.29,
+   "vol_h1": 4,
    "buys_h1": 0,
-   "sells_h1": 6,
+   "sells_h1": 7,
    "buys_m5": 0,
    "sells_m5": 1,
    "holders": null,
@@ -5877,10 +6060,10 @@
    "reasons": [],
    "concerns": [],
    "red_flags": [
-    "market cap $1,737 is below $15,000: too early to tell a launch from a dud",
+    "market cap $1,731 is below $15,000: too early to tell a launch from a dud",
     "already dumped: down 93% in 24h",
-    "only 6 trades in the last hour: no real activity",
-    "liquidity $1,666 is too thin to exit"
+    "only 7 trades in the last hour: no real activity",
+    "liquidity $1,660 is too thin to exit"
    ],
    "links": [
     {
@@ -5910,7 +6093,7 @@
    "price": 0.000001461,
    "mcap": 1462,
    "liq": 1431,
-   "age_h": 13.9,
+   "age_h": 14.1,
    "chg_m5": 0,
    "chg_h1": 0.34,
    "chg_h24": -94.28,
@@ -5944,43 +6127,6 @@
    "first_seen": 1798723265167,
    "buzz": null,
    "themes": []
-  },
-  {
-   "address": "4KDt9Yx3dMiZn8hUuXmKuRpDxgfX5DJtymW8VGKvpump",
-   "symbol": "BOGD",
-   "name": "Bogd Gegeen",
-   "url": "https://dexscreener.com/solana/j9u4iv6t864bvu3zh2bar6hupfdtuna2xqwqbk11pqsj",
-   "dex": "pumpswap",
-   "quote": "SOL",
-   "price": 0.000001407,
-   "mcap": 1300,
-   "liq": 1387,
-   "age_h": 43.3,
-   "chg_m5": 0,
-   "chg_h1": 0.68,
-   "chg_h24": -11.08,
-   "vol_h1": 3,
-   "buys_h1": 0,
-   "sells_h1": 1,
-   "buys_m5": 0,
-   "sells_m5": 0,
-   "holders": null,
-   "top10_pct": null,
-   "score": 0,
-   "verdict": "SKIP",
-   "reasons": [],
-   "concerns": [],
-   "red_flags": [
-    "market cap $1,300 is below $15,000: too early to tell a launch from a dud",
-    "only 1 trades in the last hour: no real activity",
-    "liquidity $1,387 is too thin to exit"
-   ],
-   "links": [],
-   "boost": 0,
-   "sources": [],
-   "first_seen": 1798704316937,
-   "buzz": null,
-   "themes": []
   }
  ],
  "closed_this_run": [],
@@ -5991,14 +6137,22 @@
   },
   {
    "word": "inu",
-   "coins": 5
+   "coins": 4
   },
   {
    "word": "improving",
    "coins": 3
   },
   {
+   "word": "grok",
+   "coins": 3
+  },
+  {
    "word": "pumpfun",
+   "coins": 3
+  },
+  {
+   "word": "hold",
    "coins": 3
   }
  ],
